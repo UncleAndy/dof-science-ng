@@ -1,0 +1,308 @@
+{
+  "laws": {
+    "chain": [
+      "1/4",
+      "7/16",
+      "37/64",
+      "175/256",
+      "781/1024",
+      "3367/4096",
+      "14197/16384",
+      "58975/65536"
+    ],
+    "events": 19600,
+    "laws": 35,
+    "pairs": 1225,
+    "rare": [
+      {
+        "missed": 1,
+        "tv": "1/1000"
+      },
+      {
+        "missed": 1,
+        "tv": "0"
+      }
+    ],
+    "strict": 812
+  },
+  "legacy": {
+    "idle/broken": {
+      "F": [
+        1,
+        1,
+        4
+      ],
+      "invented": 0,
+      "missed": 0,
+      "personal": [
+        {
+          "B": 1,
+          "D": 0,
+          "k": 1
+        },
+        {
+          "B": 1,
+          "D": 0,
+          "k": 1
+        },
+        {
+          "B": 2,
+          "D": 2,
+          "k": 1
+        }
+      ],
+      "transition_errors": 0
+    },
+    "idle/conflict": {
+      "F": [
+        1,
+        1,
+        4
+      ],
+      "invented": 0,
+      "missed": 0,
+      "personal": [
+        {
+          "B": 1,
+          "D": 0,
+          "k": 1
+        },
+        {
+          "B": 1,
+          "D": 0,
+          "k": 1
+        },
+        {
+          "B": 2,
+          "D": 2,
+          "k": 1
+        }
+      ],
+      "transition_errors": 0
+    },
+    "idle/exact": {
+      "F": [
+        1,
+        1,
+        4
+      ],
+      "invented": 0,
+      "missed": 0,
+      "personal": [
+        {
+          "B": 1,
+          "D": 0,
+          "k": 1
+        },
+        {
+          "B": 1,
+          "D": 0,
+          "k": 1
+        },
+        {
+          "B": 2,
+          "D": 2,
+          "k": 1
+        }
+      ],
+      "transition_errors": 0
+    },
+    "idle/name": {
+      "F": [
+        1,
+        1,
+        4
+      ],
+      "invented": 0,
+      "missed": 0,
+      "personal": [
+        {
+          "B": 1,
+          "D": 0,
+          "k": 1
+        },
+        {
+          "B": 1,
+          "D": 0,
+          "k": 1
+        },
+        {
+          "B": 2,
+          "D": 2,
+          "k": 1
+        }
+      ],
+      "transition_errors": 0
+    },
+    "idle/transition": {
+      "F": [
+        1,
+        1,
+        4
+      ],
+      "invented": 0,
+      "missed": 0,
+      "personal": [
+        {
+          "B": 1,
+          "D": 0,
+          "k": 1
+        },
+        {
+          "B": 1,
+          "D": 0,
+          "k": 1
+        },
+        {
+          "B": 2,
+          "D": 2,
+          "k": 1
+        }
+      ],
+      "transition_errors": 0
+    },
+    "publish/broken": {
+      "F": [
+        1,
+        1,
+        4
+      ],
+      "invented": 0,
+      "missed": 3,
+      "personal": [
+        {
+          "B": 1,
+          "D": 0,
+          "k": 1
+        },
+        {
+          "B": 1,
+          "D": 0,
+          "k": 1
+        },
+        {
+          "B": 2,
+          "D": 2,
+          "k": 1
+        }
+      ],
+      "transition_errors": 0
+    },
+    "publish/conflict": {
+      "F": [
+        1,
+        2,
+        8
+      ],
+      "invented": 1,
+      "missed": 0,
+      "personal": [
+        {
+          "B": 1,
+          "D": 0,
+          "k": 1
+        },
+        {
+          "B": 2,
+          "D": 0,
+          "k": 1
+        },
+        {
+          "B": 4,
+          "D": 2,
+          "k": 1
+        }
+      ],
+      "transition_errors": 0
+    },
+    "publish/exact": {
+      "F": [
+        1,
+        2,
+        7
+      ],
+      "invented": 0,
+      "missed": 0,
+      "personal": [
+        {
+          "B": 1,
+          "D": 0,
+          "k": 1
+        },
+        {
+          "B": 2,
+          "D": 0,
+          "k": 1
+        },
+        {
+          "B": 4,
+          "D": 2,
+          "k": 1
+        }
+      ],
+      "transition_errors": 0
+    },
+    "publish/name": {
+      "F": [
+        1,
+        2,
+        7
+      ],
+      "invented": 1,
+      "missed": 1,
+      "personal": [
+        {
+          "B": 1,
+          "D": 0,
+          "k": 1
+        },
+        {
+          "B": 2,
+          "D": 0,
+          "k": 1
+        },
+        {
+          "B": 4,
+          "D": 2,
+          "k": 1
+        }
+      ],
+      "transition_errors": 0
+    },
+    "publish/transition": {
+      "F": [
+        1,
+        2,
+        8
+      ],
+      "invented": 2,
+      "missed": 1,
+      "personal": [
+        {
+          "B": 1,
+          "D": 0,
+          "k": 1
+        },
+        {
+          "B": 2,
+          "D": 0,
+          "k": 1
+        },
+        {
+          "B": 4,
+          "D": 2,
+          "k": 1
+        }
+      ],
+      "transition_errors": 1
+    }
+  },
+  "trees": {
+    "equal_profile_wrong": 6326,
+    "equal_projections_wrong": 37308,
+    "equal_size_wrong": 12614,
+    "identity": 255,
+    "loose_both": 52670,
+    "pairs": 65025
+  }
+}
