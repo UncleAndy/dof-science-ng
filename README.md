@@ -12,6 +12,7 @@
 - [H15. Связь численных профилей с деревьями](H15-constructive-closure/research.ru.md) и [H21. Допустимость коллапса](H21-collapse-admissibility/research.ru.md).
 - [H22. Кластерный расчёт](H22-cluster-refinement/research.ru.md) и [H23. Несовместимые сочетания](H23-incompatibility-sources/research.ru.md).
 - [H24. Наследие выбора](H24-post-collapse-legacy/research.ru.md) и [H25. Порождение и передача возможностей](H25-generation-and-inheritance/research.ru.md).
+- [H26. Оракул](H26-oracle/research.ru.md), [H27. Время на прогноз](H27-time-cost/research.ru.md) и [H28. Практический предел допустимости коллапса](H28-collapse-under-uncertainty/research.ru.md).
 
 ## Воспроизведение
 
@@ -27,4 +28,10 @@
 python3 -B H15-constructive-closure/verify.py
 python3 -B verify_h16_h24.py
 python3 -B H25-generation-and-inheritance/verify.py
+```
+
+Для [сквозной проверки H26–H28](verify_h26_h28.py) нужны Python 3.10 или новее и Lean 4.29.1. Эти исследования не требуют соседнего репозитория. Проверка повторяет расчёты, сверяет примеры с таблицами и проверяет пять утверждений H28 в Lean.
+
+```sh
+python3 -B verify_h26_h28.py
 ```
