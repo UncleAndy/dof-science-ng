@@ -1,0 +1,34 @@
+{
+  "bypass1": 16,
+  "bypass2": 64,
+  "consent1": 8,
+  "consent2": 32,
+  "forced1": 8,
+  "forced2": 32,
+  "late_bypass": [],
+  "late_consent": [],
+  "late_forced": [],
+  "late_no_power": [],
+  "late_refuse": [],
+  "late_wait": [],
+  "true_bypass": [
+    "LR"
+  ],
+  "true_consent": [
+    "LR"
+  ],
+  "true_forced": [
+    "LR"
+  ],
+  "true_no_power": [],
+  "true_refuse": [],
+  "true_wait": [],
+  "untrusted_bypass": [],
+  "untrusted_consent": [],
+  "untrusted_forced": [],
+  "untrusted_no_power": [],
+  "untrusted_refuse": [],
+  "untrusted_wait": [],
+  "wait1": 4,
+  "wait2": 16
+}

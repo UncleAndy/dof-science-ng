@@ -1,0 +1,60 @@
+{
+  "adaptive_selection": {
+    "contributions": {
+      "block_A": "69314718.05599453094172321214581765680760",
+      "block_B": "11157177.56571048778831475451549172516875",
+      "single": "1.203972804325935992622746217761838502954"
+    },
+    "refine_first": "block_A"
+  },
+  "control": {
+    "after": [
+      6,
+      8
+    ],
+    "before": [
+      6,
+      6
+    ],
+    "comparisons": 2560,
+    "relations": 256
+  },
+  "cross_incompatibilities": {
+    "C": 1,
+    "omega": 11,
+    "overestimate_if_C_ignored": 1,
+    "raw_product": 12
+  },
+  "exact_vs_cluster": {
+    "coarse_interval": [
+      32,
+      32768
+    ],
+    "contains_exact": true,
+    "exact_product": 720
+  },
+  "external_reference": {
+    "coarse_decisive": false,
+    "coarse_interval": [
+      32,
+      32768
+    ],
+    "decision": "Omega < theta",
+    "refined_decisive": true,
+    "refined_exact": 720,
+    "theta": 1000
+  },
+  "log_scale": {
+    "N": 8000000000,
+    "log_width": "4086604990.127925465644112770429295479032",
+    "menu_range": [
+      3,
+      5
+    ]
+  },
+  "refinement": {
+    "coarse_width": "16.09437912434100374600759333226187639526",
+    "narrows": true,
+    "refined_width": "6.019864021629679963113731088809192514768"
+  }
+}

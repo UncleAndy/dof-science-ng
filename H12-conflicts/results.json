@@ -1,0 +1,283 @@
+{
+  "classes": {
+    "conflict": 14,
+    "empty": 1,
+    "independent": 1,
+    "threat": 50,
+    "unavoidable": 15
+  },
+  "effects": {
+    "0N": [
+      "B",
+      "safe"
+    ],
+    "0P": [
+      "safe"
+    ],
+    "0W": [
+      "B",
+      "safe"
+    ],
+    "1N": [
+      "safe"
+    ],
+    "1P": [
+      "E"
+    ],
+    "1W": [
+      "B",
+      "E"
+    ]
+  },
+  "example": [
+    [
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      24
+    ],
+    [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        2
+      ],
+      12
+    ]
+  ],
+  "filters": {
+    "A_only_possible": 169,
+    "D_only_possible": 169,
+    "interlock_full_axes": 265,
+    "interlock_strict": 462,
+    "joint_only": 264,
+    "less": 246,
+    "matrices": 512,
+    "more": 178,
+    "multiple_minima": 462,
+    "no_safe_menu": 1,
+    "tested": 25088,
+    "tie": 87,
+    "unequal_minima": 297
+  },
+  "late": [],
+  "silent": [],
+  "time": {
+    "cause": {
+      "failures_by_deadline": [
+        0,
+        0
+      ],
+      "guarantee": true,
+      "personal": [
+        9,
+        4,
+        4,
+        1
+      ],
+      "safe_layers": [
+        12,
+        12
+      ],
+      "safe_paths": 144
+    },
+    "guard0": {
+      "failures_by_deadline": [
+        0,
+        0
+      ],
+      "guarantee": true,
+      "personal": [
+        4,
+        4,
+        4,
+        1
+      ],
+      "safe_layers": [
+        8,
+        8
+      ],
+      "safe_paths": 64
+    },
+    "guard1": {
+      "failures_by_deadline": [
+        0,
+        0
+      ],
+      "guarantee": true,
+      "personal": [
+        4,
+        4,
+        2,
+        1
+      ],
+      "safe_layers": [
+        4,
+        8
+      ],
+      "safe_paths": 32
+    },
+    "guard2": {
+      "failures_by_deadline": [
+        0,
+        0
+      ],
+      "guarantee": true,
+      "personal": [
+        4,
+        4,
+        1,
+        1
+      ],
+      "safe_layers": [
+        4,
+        4
+      ],
+      "safe_paths": 16
+    },
+    "loss": {
+      "failures_by_deadline": [
+        0,
+        0
+      ],
+      "guarantee": true,
+      "personal": [
+        0,
+        4,
+        4,
+        1
+      ],
+      "safe_layers": [
+        4,
+        4
+      ],
+      "safe_paths": 16
+    },
+    "narrow0": {
+      "failures_by_deadline": [
+        0,
+        0
+      ],
+      "guarantee": true,
+      "personal": [
+        1,
+        4,
+        4,
+        1
+      ],
+      "safe_layers": [
+        4,
+        4
+      ],
+      "safe_paths": 16
+    },
+    "narrow1": {
+      "failures_by_deadline": [
+        0,
+        0
+      ],
+      "guarantee": true,
+      "personal": [
+        1,
+        4,
+        2,
+        1
+      ],
+      "safe_layers": [
+        2,
+        4
+      ],
+      "safe_paths": 8
+    },
+    "narrow2": {
+      "failures_by_deadline": [
+        0,
+        0
+      ],
+      "guarantee": true,
+      "personal": [
+        1,
+        4,
+        1,
+        1
+      ],
+      "safe_layers": [
+        2,
+        2
+      ],
+      "safe_paths": 4
+    },
+    "new_D": {
+      "failures_by_deadline": [
+        0,
+        64
+      ],
+      "guarantee": false,
+      "personal": [
+        4,
+        4,
+        4,
+        1
+      ],
+      "safe_layers": [
+        8,
+        8
+      ],
+      "safe_paths": 64
+    },
+    "once": {
+      "failures_by_deadline": [
+        0,
+        32
+      ],
+      "guarantee": false,
+      "personal": [
+        4,
+        4,
+        4,
+        1
+      ],
+      "safe_layers": [
+        8,
+        8
+      ],
+      "safe_paths": 64
+    },
+    "wait": {
+      "failures_by_deadline": [
+        48,
+        32
+      ],
+      "guarantee": false,
+      "personal": [
+        4,
+        4,
+        4,
+        1
+      ],
+      "safe_layers": [
+        8,
+        8
+      ],
+      "safe_paths": 64
+    }
+  },
+  "timely": [
+    "PN"
+  ],
+  "untrusted": [],
+  "voluntary": {
+    "accept_both": true,
+    "decline": false,
+    "withdraw": false
+  }
+}

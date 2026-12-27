@@ -1,0 +1,203 @@
+{
+  "checks": {
+    "all_worlds_have_safe_action": 441,
+    "empty_intersection": 84,
+    "full_safe": 1032,
+    "policies": 3381,
+    "relations": 441,
+    "safe_policies": 840
+  },
+  "examples": {
+    "blind": [
+      0,
+      {
+        "o0": []
+      }
+    ],
+    "early": [
+      4,
+      {
+        "o0": [
+          "a",
+          "b"
+        ],
+        "o1": [
+          "b",
+          "c"
+        ]
+      }
+    ],
+    "early_memory": {
+      "C_options": [
+        "read"
+      ],
+      "common": {
+        "x": [
+          "X",
+          "XY"
+        ],
+        "y": [
+          "Y",
+          "XY"
+        ]
+      },
+      "policies": [
+        {
+          "x": "X",
+          "y": "Y"
+        },
+        {
+          "x": "X",
+          "y": "XY"
+        },
+        {
+          "x": "XY",
+          "y": "Y"
+        },
+        {
+          "x": "XY",
+          "y": "XY"
+        }
+      ]
+    },
+    "error": {
+      "C_options": [
+        "read"
+      ],
+      "common": {
+        "x": [
+          "XY"
+        ],
+        "y": [
+          "XY"
+        ]
+      },
+      "policies": [
+        {
+          "x": "XY",
+          "y": "XY"
+        }
+      ]
+    },
+    "error_or_refusal": [
+      [
+        1,
+        {
+          "o0": [
+            "b"
+          ],
+          "o1": [
+            "b"
+          ]
+        }
+      ]
+    ],
+    "forgotten": {
+      "C_options": [
+        "read"
+      ],
+      "common": {
+        "?": [
+          "XY"
+        ]
+      },
+      "policies": [
+        {
+          "?": "XY"
+        }
+      ]
+    },
+    "hidden": {
+      "C_options": [
+        "wait",
+        "radio"
+      ],
+      "common": {
+        "*": [
+          "XY"
+        ]
+      },
+      "policies": [
+        {
+          "*": "XY"
+        }
+      ]
+    },
+    "late": {
+      "C_options": [
+        "wait",
+        "radio"
+      ],
+      "common": {
+        "?": [
+          "XY"
+        ]
+      },
+      "policies": [
+        {
+          "?": "XY"
+        }
+      ]
+    },
+    "refusal": {
+      "C_options": [
+        "read"
+      ],
+      "common": {
+        "?": [
+          "XY"
+        ],
+        "x": [
+          "X",
+          "XY"
+        ],
+        "y": [
+          "Y",
+          "XY"
+        ]
+      },
+      "policies": [
+        {
+          "?": "XY",
+          "x": "X",
+          "y": "Y"
+        },
+        {
+          "?": "XY",
+          "x": "X",
+          "y": "XY"
+        },
+        {
+          "?": "XY",
+          "x": "XY",
+          "y": "Y"
+        },
+        {
+          "?": "XY",
+          "x": "XY",
+          "y": "XY"
+        }
+      ]
+    }
+  },
+  "relations": 9,
+  "two_step": {
+    "empty_true": 14208,
+    "mild_witness": {
+      "naive": 2,
+      "s1": 1,
+      "s2": 2,
+      "true": 1
+    },
+    "mismatch": 239028,
+    "over": 239028,
+    "strong_witness": {
+      "naive": 4,
+      "s1": 2,
+      "s2": 2,
+      "true": 0
+    },
+    "total": 262144,
+    "under": 0
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "audit": {
+    "collapsed_labels": [
+      "harm",
+      "safe"
+    ],
+    "gain_grid": [
+      {
+        "Omega0": 1,
+        "Omega1": 1,
+        "added": [],
+        "harm0": 1,
+        "harm1": 1,
+        "new_safe": [],
+        "prevented": [],
+        "removed": [],
+        "safe0": 0,
+        "safe1": 0
+      },
+      {
+        "Omega0": 1,
+        "Omega1": 2,
+        "added": [
+          "s0"
+        ],
+        "harm0": 1,
+        "harm1": 1,
+        "new_safe": [
+          "s0"
+        ],
+        "prevented": [],
+        "removed": [],
+        "safe0": 0,
+        "safe1": 1
+      },
+      {
+        "Omega0": 1,
+        "Omega1": 3,
+        "added": [
+          "s0",
+          "s1"
+        ],
+        "harm0": 1,
+        "harm1": 1,
+        "new_safe": [
+          "s0",
+          "s1"
+        ],
+        "prevented": [],
+        "removed": [],
+        "safe0": 0,
+        "safe1": 2
+      }
+    ],
+    "orientations": [
+      {
+        "Omega0": 2,
+        "Omega1": 2,
+        "added": [
+          "hD",
+          "s1"
+        ],
+        "harm0": 1,
+        "harm1": 1,
+        "new_safe": [
+          "s1"
+        ],
+        "prevented": [
+          "hA"
+        ],
+        "removed": [
+          "hA",
+          "s0"
+        ],
+        "safe0": 1,
+        "safe1": 1
+      },
+      {
+        "Omega0": 2,
+        "Omega1": 2,
+        "added": [],
+        "harm0": 1,
+        "harm1": 1,
+        "new_safe": [],
+        "prevented": [],
+        "removed": [],
+        "safe0": 1,
+        "safe1": 1
+      }
+    ],
+    "pairs": 225,
+    "patterns": [
+      [
+        false,
+        false
+      ],
+      [
+        false,
+        true
+      ],
+      [
+        true,
+        false
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "same_baseline": [
+      {
+        "Omega0": 2,
+        "Omega1": 2,
+        "added": [],
+        "harm0": 1,
+        "harm1": 1,
+        "new_safe": [],
+        "prevented": [],
+        "removed": [],
+        "safe0": 1,
+        "safe1": 1
+      },
+      {
+        "Omega0": 2,
+        "Omega1": 2,
+        "added": [
+          "hD",
+          "s1"
+        ],
+        "harm0": 1,
+        "harm1": 1,
+        "new_safe": [
+          "s1"
+        ],
+        "prevented": [
+          "hA"
+        ],
+        "removed": [
+          "hA",
+          "s0"
+        ],
+        "safe0": 1,
+        "safe1": 1
+      }
+    ],
+    "trees": [
+      [
+        {
+          "count": 2,
+          "personal": [
+            [
+              [
+                "hA"
+              ],
+              [
+                "s0"
+              ]
+            ],
+            [
+              [
+                "observe"
+              ]
+            ],
+            [
+              [
+                "fixed"
+              ]
+            ]
+          ],
+          "safe": 1
+        },
+        {
+          "count": 2,
+          "personal": [
+            [
+              [
+                "hA",
+                "stay"
+              ],
+              [
+                "s0",
+                "stay"
+              ]
+            ],
+            [
+              [
+                "observe",
+                "loss"
+              ],
+              [
+                "observe",
+                "stay"
+              ]
+            ],
+            [
+              [
+                "fixed",
+                "fixed"
+              ]
+            ]
+          ],
+          "safe": 1
+        }
+      ],
+      [
+        {
+          "count": 2,
+          "personal": [
+            [
+              [
+                "hD"
+              ],
+              [
+                "s1"
+              ]
+            ],
+            [
+              [
+                "observe"
+              ]
+            ],
+            [
+              [
+                "fixed"
+              ]
+            ]
+          ],
+          "safe": 1
+        },
+        {
+          "count": 2,
+          "personal": [
+            [
+              [
+                "hD",
+                "stay"
+              ],
+              [
+                "s1",
+                "stay"
+              ]
+            ],
+            [
+              [
+                "observe",
+                "loss"
+              ],
+              [
+                "observe",
+                "stay"
+              ]
+            ],
+            [
+              [
+                "fixed",
+                "fixed"
+              ]
+            ]
+          ],
+          "safe": 1
+        }
+      ]
+    ]
+  },
+  "prevention_and_gain": {
+    "Omega0": 3,
+    "Omega1": 3,
+    "added": [
+      "s1"
+    ],
+    "harm0": 2,
+    "harm1": 1,
+    "new_safe": [
+      "s1"
+    ],
+    "prevented": [
+      "hA"
+    ],
+    "removed": [
+      "hA"
+    ],
+    "safe0": 1,
+    "safe1": 2
+  },
+  "pure_gain": {
+    "Omega0": 2,
+    "Omega1": 3,
+    "added": [
+      "g0"
+    ],
+    "harm0": 1,
+    "harm1": 1,
+    "new_safe": [
+      "g0"
+    ],
+    "prevented": [],
+    "removed": [],
+    "safe0": 1,
+    "safe1": 2
+  },
+  "pure_prevention": {
+    "Omega0": 3,
+    "Omega1": 2,
+    "added": [],
+    "harm0": 2,
+    "harm1": 1,
+    "new_safe": [],
+    "prevented": [
+      "hA"
+    ],
+    "removed": [
+      "hA"
+    ],
+    "safe0": 1,
+    "safe1": 1
+  },
+  "same_count_gain_only": {
+    "Omega0": 2,
+    "Omega1": 3,
+    "added": [
+      "g0"
+    ],
+    "harm0": 1,
+    "harm1": 1,
+    "new_safe": [
+      "g0"
+    ],
+    "prevented": [],
+    "removed": [],
+    "safe0": 1,
+    "safe1": 2
+  },
+  "same_count_prevention_plus_gain": {
+    "Omega0": 3,
+    "Omega1": 3,
+    "added": [
+      "s1"
+    ],
+    "harm0": 2,
+    "harm1": 1,
+    "new_safe": [
+      "s1"
+    ],
+    "prevented": [
+      "hA"
+    ],
+    "removed": [
+      "hA"
+    ],
+    "safe0": 1,
+    "safe1": 2
+  },
+  "unmatched_worlds": {
+    "counts": [
+      2,
+      2
+    ],
+    "identification": "no cross-world relation supplied"
+  }
+}

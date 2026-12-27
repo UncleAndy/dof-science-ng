@@ -1,0 +1,30 @@
+# DOF-SCIENCE-NG
+
+Исследования математического ядра [DOF-CORE-NG](https://github.com/UncleAndy/dof-core-ng). Какие возможности отдельных участников совместимы? Когда сохранение элемента даёт больше совместных продолжений? Что остаётся доступным другим после исчезновения автора открытия?
+
+[Все исследования по порядку и их зависимости](PLAN.ru.md) · [Обзор H16–H24](REVIEW-H16-H24.ru.md) · [Протокол повторной проверки](PROTOCOL-H16-H24.ru.md)
+
+В каждом каталоге `README.ru.md` содержит постановку и статус, `protocol.ru.md` фиксирует условия проверки, `research.ru.md` приводит доказательства, контрпримеры и границы вывода. Числа относятся к указанным моделям. Короткие идентификаторы ранних редакций исследований относятся к истории до выделения этой серии в отдельный репозиторий.
+
+## С чего начать
+
+- [H1. Совместное пространство возможностей](H1-joint-space/research.ru.md) и [H8. Сохранение полного состава](H8-system-integrity/research.ru.md).
+- [H15. Связь численных профилей с деревьями](H15-constructive-closure/research.ru.md) и [H21. Допустимость коллапса](H21-collapse-admissibility/research.ru.md).
+- [H22. Кластерный расчёт](H22-cluster-refinement/research.ru.md) и [H23. Несовместимые сочетания](H23-incompatibility-sources/research.ru.md).
+- [H24. Наследие выбора](H24-post-collapse-legacy/research.ru.md) и [H25. Порождение и передача возможностей](H25-generation-and-inheritance/research.ru.md).
+
+## Воспроизведение
+
+Для расчётов нужен Python 3 без `-O`. Пример из корня репозитория:
+
+```sh
+(cd H1-joint-space && python3 -B check.py | diff -u results.json -)
+```
+
+Для проверки доказательств H15, H16, H19 и H25 нужны Lean 4.29.1 и Git. Поместите репозиторий ядра рядом с `DOF-SCIENCE-NG` под именем `DOF-CORE-NG`. Проверяющие программы читают `lean/DOF.lean` из коммита `b12cf6cd69255cd450798dc9d1a11b8c08f1afe9` и сверяют контрольную сумму. Если соседнего репозитория нет, можно положить точную копию этого файла под именем `DOF.lean` в каждый из четырёх каталогов.
+
+```sh
+python3 -B H15-constructive-closure/verify.py
+python3 -B verify_h16_h24.py
+python3 -B H25-generation-and-inheritance/verify.py
+```

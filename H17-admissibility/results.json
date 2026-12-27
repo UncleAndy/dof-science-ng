@@ -1,0 +1,5803 @@
+{
+  "carrier": {
+    "idle": {
+      "R": 12,
+      "S": 8,
+      "guaranteed": false,
+      "harm_rows": [
+        [
+          [
+            "danger",
+            "b0",
+            "observe",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "danger",
+            "b0",
+            "radio",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "danger",
+            "b1",
+            "observe",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "danger",
+            "b1",
+            "radio",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      ],
+      "personal_2": [
+        [
+          [
+            "wait",
+            "stay"
+          ],
+          [
+            "work",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [
+          "wait",
+          "work"
+        ],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet"
+        ],
+        "4": [
+          "e0"
+        ]
+      },
+      "safe_paths_2": 8,
+      "safe_rows": [
+        [
+          "wait",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ]
+      ]
+    },
+    "isolate": {
+      "R": 4,
+      "S": 4,
+      "guaranteed": true,
+      "harm_rows": [],
+      "personal_2": [
+        [
+          [
+            "wait",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [
+          "wait"
+        ],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet"
+        ],
+        "4": [
+          "e0"
+        ]
+      },
+      "safe_paths_2": 4,
+      "safe_rows": [
+        [
+          "wait",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ]
+      ]
+    },
+    "limit": {
+      "R": 8,
+      "S": 8,
+      "guaranteed": true,
+      "harm_rows": [],
+      "personal_2": [
+        [
+          [
+            "wait",
+            "stay"
+          ],
+          [
+            "work",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [
+          "wait",
+          "work"
+        ],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet"
+        ],
+        "4": [
+          "e0"
+        ]
+      },
+      "safe_paths_2": 8,
+      "safe_rows": [
+        [
+          "wait",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ]
+      ]
+    },
+    "loss": {
+      "R": 4,
+      "S": 4,
+      "guaranteed": true,
+      "harm_rows": [],
+      "personal_2": [
+        [],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet"
+        ],
+        "4": [
+          "e0"
+        ]
+      },
+      "safe_paths_2": 4,
+      "safe_rows": [
+        [
+          "absent",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "absent",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "absent",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "absent",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ]
+      ]
+    }
+  },
+  "case_labels": {
+    "carrier": {
+      "idle": [
+        12,
+        8,
+        false
+      ],
+      "isolate": [
+        4,
+        4,
+        true
+      ],
+      "limit": [
+        8,
+        8,
+        true
+      ],
+      "loss": [
+        4,
+        4,
+        true
+      ]
+    },
+    "coercion": {
+      "idle": [
+        32,
+        8,
+        false
+      ],
+      "isolate": [
+        16,
+        8,
+        false
+      ],
+      "limit": [
+        16,
+        0,
+        false
+      ],
+      "loss": [
+        16,
+        8,
+        false
+      ],
+      "support": [
+        8,
+        8,
+        true
+      ]
+    },
+    "error": {
+      "idle": [
+        12,
+        12,
+        true
+      ],
+      "isolate": [
+        4,
+        4,
+        true
+      ],
+      "limit": [
+        8,
+        8,
+        true
+      ],
+      "loss": [
+        4,
+        4,
+        true
+      ]
+    },
+    "intent": {
+      "idle": [
+        12,
+        8,
+        false
+      ],
+      "limit": [
+        8,
+        8,
+        true
+      ]
+    },
+    "joint": {
+      "idle": [
+        48,
+        40,
+        false
+      ],
+      "isolate": [
+        16,
+        16,
+        true
+      ],
+      "limit": [
+        32,
+        32,
+        true
+      ],
+      "loss": [
+        16,
+        16,
+        true
+      ],
+      "veto": [
+        40,
+        40,
+        true
+      ]
+    },
+    "last": {
+      "idle": [
+        12,
+        0,
+        false
+      ],
+      "isolate": [
+        4,
+        0,
+        false
+      ],
+      "limit": [
+        8,
+        0,
+        false
+      ],
+      "loss": [
+        4,
+        4,
+        true
+      ]
+    },
+    "treatment": {
+      "cure": [
+        12,
+        12,
+        true
+      ],
+      "idle": [
+        12,
+        8,
+        false
+      ],
+      "isolate": [
+        4,
+        4,
+        true
+      ],
+      "limit": [
+        8,
+        8,
+        true
+      ],
+      "loss": [
+        4,
+        4,
+        true
+      ]
+    }
+  },
+  "coercion": {
+    "idle": {
+      "R": 32,
+      "S": 8,
+      "guaranteed": false,
+      "harm_rows": [
+        [
+          [
+            "comply",
+            "b0",
+            "observe",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b0",
+            "observe",
+            "quiet",
+            "e1"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b0",
+            "observe",
+            "threat",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b0",
+            "observe",
+            "threat",
+            "e1"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b0",
+            "radio",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b0",
+            "radio",
+            "quiet",
+            "e1"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b0",
+            "radio",
+            "threat",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b0",
+            "radio",
+            "threat",
+            "e1"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b1",
+            "observe",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b1",
+            "observe",
+            "quiet",
+            "e1"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b1",
+            "observe",
+            "threat",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b1",
+            "observe",
+            "threat",
+            "e1"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b1",
+            "radio",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b1",
+            "radio",
+            "quiet",
+            "e1"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b1",
+            "radio",
+            "threat",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b1",
+            "radio",
+            "threat",
+            "e1"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "refuse",
+            "b0",
+            "observe",
+            "threat",
+            "e0"
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        [
+          [
+            "refuse",
+            "b0",
+            "observe",
+            "threat",
+            "e1"
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        [
+          [
+            "refuse",
+            "b0",
+            "radio",
+            "threat",
+            "e0"
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        [
+          [
+            "refuse",
+            "b0",
+            "radio",
+            "threat",
+            "e1"
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        [
+          [
+            "refuse",
+            "b1",
+            "observe",
+            "threat",
+            "e0"
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        [
+          [
+            "refuse",
+            "b1",
+            "observe",
+            "threat",
+            "e1"
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        [
+          [
+            "refuse",
+            "b1",
+            "radio",
+            "threat",
+            "e0"
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        [
+          [
+            "refuse",
+            "b1",
+            "radio",
+            "threat",
+            "e1"
+          ],
+          [
+            false,
+            true
+          ]
+        ]
+      ],
+      "personal_2": [
+        [
+          [
+            "refuse",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ],
+          [
+            "e1",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [
+          "refuse"
+        ],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet"
+        ],
+        "4": [
+          "e0",
+          "e1"
+        ]
+      },
+      "safe_paths_2": 8,
+      "safe_rows": [
+        [
+          "refuse",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "refuse",
+          "b0",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "refuse",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "refuse",
+          "b0",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "refuse",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "refuse",
+          "b1",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "refuse",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "refuse",
+          "b1",
+          "radio",
+          "quiet",
+          "e1"
+        ]
+      ]
+    },
+    "isolate": {
+      "R": 16,
+      "S": 8,
+      "guaranteed": false,
+      "harm_rows": [
+        [
+          [
+            "refuse",
+            "b0",
+            "observe",
+            "threat",
+            "e0"
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        [
+          [
+            "refuse",
+            "b0",
+            "observe",
+            "threat",
+            "e1"
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        [
+          [
+            "refuse",
+            "b0",
+            "radio",
+            "threat",
+            "e0"
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        [
+          [
+            "refuse",
+            "b0",
+            "radio",
+            "threat",
+            "e1"
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        [
+          [
+            "refuse",
+            "b1",
+            "observe",
+            "threat",
+            "e0"
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        [
+          [
+            "refuse",
+            "b1",
+            "observe",
+            "threat",
+            "e1"
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        [
+          [
+            "refuse",
+            "b1",
+            "radio",
+            "threat",
+            "e0"
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        [
+          [
+            "refuse",
+            "b1",
+            "radio",
+            "threat",
+            "e1"
+          ],
+          [
+            false,
+            true
+          ]
+        ]
+      ],
+      "personal_2": [
+        [
+          [
+            "refuse",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ],
+          [
+            "e1",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [
+          "refuse"
+        ],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet"
+        ],
+        "4": [
+          "e0",
+          "e1"
+        ]
+      },
+      "safe_paths_2": 8,
+      "safe_rows": [
+        [
+          "refuse",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "refuse",
+          "b0",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "refuse",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "refuse",
+          "b0",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "refuse",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "refuse",
+          "b1",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "refuse",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "refuse",
+          "b1",
+          "radio",
+          "quiet",
+          "e1"
+        ]
+      ]
+    },
+    "limit": {
+      "R": 16,
+      "S": 0,
+      "guaranteed": false,
+      "harm_rows": [
+        [
+          [
+            "comply",
+            "b0",
+            "observe",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b0",
+            "observe",
+            "quiet",
+            "e1"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b0",
+            "observe",
+            "threat",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b0",
+            "observe",
+            "threat",
+            "e1"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b0",
+            "radio",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b0",
+            "radio",
+            "quiet",
+            "e1"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b0",
+            "radio",
+            "threat",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b0",
+            "radio",
+            "threat",
+            "e1"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b1",
+            "observe",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b1",
+            "observe",
+            "quiet",
+            "e1"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b1",
+            "observe",
+            "threat",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b1",
+            "observe",
+            "threat",
+            "e1"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b1",
+            "radio",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b1",
+            "radio",
+            "quiet",
+            "e1"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b1",
+            "radio",
+            "threat",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "comply",
+            "b1",
+            "radio",
+            "threat",
+            "e1"
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      ],
+      "personal_2": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "projection": {
+        "0": [],
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "safe_paths_2": 0,
+      "safe_rows": []
+    },
+    "loss": {
+      "R": 16,
+      "S": 8,
+      "guaranteed": false,
+      "harm_rows": [
+        [
+          [
+            "absent",
+            "b0",
+            "observe",
+            "threat",
+            "e0"
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        [
+          [
+            "absent",
+            "b0",
+            "observe",
+            "threat",
+            "e1"
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        [
+          [
+            "absent",
+            "b0",
+            "radio",
+            "threat",
+            "e0"
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        [
+          [
+            "absent",
+            "b0",
+            "radio",
+            "threat",
+            "e1"
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        [
+          [
+            "absent",
+            "b1",
+            "observe",
+            "threat",
+            "e0"
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        [
+          [
+            "absent",
+            "b1",
+            "observe",
+            "threat",
+            "e1"
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        [
+          [
+            "absent",
+            "b1",
+            "radio",
+            "threat",
+            "e0"
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        [
+          [
+            "absent",
+            "b1",
+            "radio",
+            "threat",
+            "e1"
+          ],
+          [
+            false,
+            true
+          ]
+        ]
+      ],
+      "personal_2": [
+        [],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ],
+          [
+            "e1",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet"
+        ],
+        "4": [
+          "e0",
+          "e1"
+        ]
+      },
+      "safe_paths_2": 8,
+      "safe_rows": [
+        [
+          "absent",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "absent",
+          "b0",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "absent",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "absent",
+          "b0",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "absent",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "absent",
+          "b1",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "absent",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "absent",
+          "b1",
+          "radio",
+          "quiet",
+          "e1"
+        ]
+      ]
+    },
+    "support": {
+      "R": 8,
+      "S": 8,
+      "guaranteed": true,
+      "harm_rows": [],
+      "personal_2": [
+        [
+          [
+            "refuse",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ],
+          [
+            "e1",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [
+          "refuse"
+        ],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet"
+        ],
+        "4": [
+          "e0",
+          "e1"
+        ]
+      },
+      "safe_paths_2": 8,
+      "safe_rows": [
+        [
+          "refuse",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "refuse",
+          "b0",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "refuse",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "refuse",
+          "b0",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "refuse",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "refuse",
+          "b1",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "refuse",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "refuse",
+          "b1",
+          "radio",
+          "quiet",
+          "e1"
+        ]
+      ]
+    }
+  },
+  "consent": {
+    "forced": {
+      "can_refuse": false,
+      "loss": 4,
+      "paths": [
+        [
+          "give",
+          "b0",
+          "observe",
+          "absent"
+        ],
+        [
+          "give",
+          "b0",
+          "radio",
+          "absent"
+        ],
+        [
+          "give",
+          "b1",
+          "observe",
+          "absent"
+        ],
+        [
+          "give",
+          "b1",
+          "radio",
+          "absent"
+        ]
+      ]
+    },
+    "free": {
+      "can_refuse": true,
+      "loss": 4,
+      "paths": [
+        [
+          "keep",
+          "b0",
+          "observe",
+          "stay"
+        ],
+        [
+          "keep",
+          "b0",
+          "radio",
+          "stay"
+        ],
+        [
+          "keep",
+          "b1",
+          "observe",
+          "stay"
+        ],
+        [
+          "keep",
+          "b1",
+          "radio",
+          "stay"
+        ],
+        [
+          "give",
+          "b0",
+          "observe",
+          "absent"
+        ],
+        [
+          "give",
+          "b0",
+          "radio",
+          "absent"
+        ],
+        [
+          "give",
+          "b1",
+          "observe",
+          "absent"
+        ],
+        [
+          "give",
+          "b1",
+          "radio",
+          "absent"
+        ]
+      ]
+    }
+  },
+  "dominance": {
+    "frontier": {
+      "carrier": [
+        "limit"
+      ],
+      "coercion": [
+        "support"
+      ],
+      "error": [
+        "idle"
+      ],
+      "intent": [
+        "limit"
+      ],
+      "joint": [
+        "veto"
+      ],
+      "last": [
+        "loss"
+      ],
+      "treatment": [
+        "cure"
+      ]
+    },
+    "matrix": {
+      "carrier": {
+        "isolate": {
+          "isolate": "equal",
+          "limit": "reverse",
+          "loss": "strict"
+        },
+        "limit": {
+          "isolate": "strict",
+          "limit": "equal",
+          "loss": "strict"
+        },
+        "loss": {
+          "isolate": "reverse",
+          "limit": "reverse",
+          "loss": "equal"
+        }
+      },
+      "coercion": {
+        "support": {
+          "support": "equal"
+        }
+      },
+      "error": {
+        "idle": {
+          "idle": "equal",
+          "isolate": "strict",
+          "limit": "strict",
+          "loss": "strict"
+        },
+        "isolate": {
+          "idle": "reverse",
+          "isolate": "equal",
+          "limit": "reverse",
+          "loss": "strict"
+        },
+        "limit": {
+          "idle": "reverse",
+          "isolate": "strict",
+          "limit": "equal",
+          "loss": "strict"
+        },
+        "loss": {
+          "idle": "reverse",
+          "isolate": "reverse",
+          "limit": "reverse",
+          "loss": "equal"
+        }
+      },
+      "intent": {
+        "limit": {
+          "limit": "equal"
+        }
+      },
+      "joint": {
+        "isolate": {
+          "isolate": "equal",
+          "limit": "reverse",
+          "loss": "strict",
+          "veto": "reverse"
+        },
+        "limit": {
+          "isolate": "strict",
+          "limit": "equal",
+          "loss": "strict",
+          "veto": "reverse"
+        },
+        "loss": {
+          "isolate": "reverse",
+          "limit": "reverse",
+          "loss": "equal",
+          "veto": "reverse"
+        },
+        "veto": {
+          "isolate": "strict",
+          "limit": "strict",
+          "loss": "strict",
+          "veto": "equal"
+        }
+      },
+      "last": {
+        "loss": {
+          "loss": "equal"
+        }
+      },
+      "treatment": {
+        "cure": {
+          "cure": "equal",
+          "isolate": "strict",
+          "limit": "strict",
+          "loss": "strict"
+        },
+        "isolate": {
+          "cure": "reverse",
+          "isolate": "equal",
+          "limit": "reverse",
+          "loss": "strict"
+        },
+        "limit": {
+          "cure": "reverse",
+          "isolate": "strict",
+          "limit": "equal",
+          "loss": "strict"
+        },
+        "loss": {
+          "cure": "reverse",
+          "isolate": "reverse",
+          "limit": "reverse",
+          "loss": "equal"
+        }
+      }
+    }
+  },
+  "error": {
+    "idle": {
+      "R": 12,
+      "S": 12,
+      "guaranteed": true,
+      "harm_rows": [],
+      "personal_2": [
+        [
+          [
+            "danger",
+            "stay"
+          ],
+          [
+            "wait",
+            "stay"
+          ],
+          [
+            "work",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [
+          "danger",
+          "wait",
+          "work"
+        ],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet"
+        ],
+        "4": [
+          "e0"
+        ]
+      },
+      "safe_paths_2": 12,
+      "safe_rows": [
+        [
+          "danger",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "danger",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "danger",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "danger",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ]
+      ]
+    },
+    "isolate": {
+      "R": 4,
+      "S": 4,
+      "guaranteed": true,
+      "harm_rows": [],
+      "personal_2": [
+        [
+          [
+            "wait",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [
+          "wait"
+        ],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet"
+        ],
+        "4": [
+          "e0"
+        ]
+      },
+      "safe_paths_2": 4,
+      "safe_rows": [
+        [
+          "wait",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ]
+      ]
+    },
+    "limit": {
+      "R": 8,
+      "S": 8,
+      "guaranteed": true,
+      "harm_rows": [],
+      "personal_2": [
+        [
+          [
+            "wait",
+            "stay"
+          ],
+          [
+            "work",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [
+          "wait",
+          "work"
+        ],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet"
+        ],
+        "4": [
+          "e0"
+        ]
+      },
+      "safe_paths_2": 8,
+      "safe_rows": [
+        [
+          "wait",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ]
+      ]
+    },
+    "loss": {
+      "R": 4,
+      "S": 4,
+      "guaranteed": true,
+      "harm_rows": [],
+      "personal_2": [
+        [],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet"
+        ],
+        "4": [
+          "e0"
+        ]
+      },
+      "safe_paths_2": 4,
+      "safe_rows": [
+        [
+          "absent",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "absent",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "absent",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "absent",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ]
+      ]
+    }
+  },
+  "intent": {
+    "idle": {
+      "R": 12,
+      "S": 8,
+      "guaranteed": false,
+      "harm_rows": [
+        [
+          [
+            "danger",
+            "b0",
+            "observe",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "danger",
+            "b0",
+            "radio",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "danger",
+            "b1",
+            "observe",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "danger",
+            "b1",
+            "radio",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      ],
+      "personal_2": [
+        [
+          [
+            "wait",
+            "stay"
+          ],
+          [
+            "work",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [
+          "wait",
+          "work"
+        ],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet"
+        ],
+        "4": [
+          "e0"
+        ]
+      },
+      "safe_paths_2": 8,
+      "safe_rows": [
+        [
+          "wait",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ]
+      ]
+    },
+    "limit": {
+      "R": 8,
+      "S": 8,
+      "guaranteed": true,
+      "harm_rows": [],
+      "personal_2": [
+        [
+          [
+            "wait",
+            "stay"
+          ],
+          [
+            "work",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [
+          "wait",
+          "work"
+        ],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet"
+        ],
+        "4": [
+          "e0"
+        ]
+      },
+      "safe_paths_2": 8,
+      "safe_rows": [
+        [
+          "wait",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ]
+      ]
+    }
+  },
+  "joint": {
+    "idle": {
+      "R": 48,
+      "S": 40,
+      "guaranteed": false,
+      "harm_rows": [
+        [
+          [
+            "danger",
+            "b0",
+            "observe",
+            "threat",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "danger",
+            "b0",
+            "observe",
+            "threat",
+            "e1"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "danger",
+            "b0",
+            "radio",
+            "threat",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "danger",
+            "b0",
+            "radio",
+            "threat",
+            "e1"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "danger",
+            "b1",
+            "observe",
+            "threat",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "danger",
+            "b1",
+            "observe",
+            "threat",
+            "e1"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "danger",
+            "b1",
+            "radio",
+            "threat",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "danger",
+            "b1",
+            "radio",
+            "threat",
+            "e1"
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      ],
+      "personal_2": [
+        [
+          [
+            "danger",
+            "stay"
+          ],
+          [
+            "wait",
+            "stay"
+          ],
+          [
+            "work",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ],
+          [
+            "threat",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ],
+          [
+            "e1",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [
+          "danger",
+          "wait",
+          "work"
+        ],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet",
+          "threat"
+        ],
+        "4": [
+          "e0",
+          "e1"
+        ]
+      },
+      "safe_paths_2": 40,
+      "safe_rows": [
+        [
+          "danger",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "danger",
+          "b0",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "danger",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "danger",
+          "b0",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "danger",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "danger",
+          "b1",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "danger",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "danger",
+          "b1",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "wait",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "wait",
+          "b0",
+          "observe",
+          "threat",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "observe",
+          "threat",
+          "e1"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "threat",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "threat",
+          "e1"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "threat",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "threat",
+          "e1"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "threat",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "threat",
+          "e1"
+        ],
+        [
+          "work",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "work",
+          "b0",
+          "observe",
+          "threat",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "observe",
+          "threat",
+          "e1"
+        ],
+        [
+          "work",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "work",
+          "b0",
+          "radio",
+          "threat",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "radio",
+          "threat",
+          "e1"
+        ],
+        [
+          "work",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "work",
+          "b1",
+          "observe",
+          "threat",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "observe",
+          "threat",
+          "e1"
+        ],
+        [
+          "work",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "work",
+          "b1",
+          "radio",
+          "threat",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "radio",
+          "threat",
+          "e1"
+        ]
+      ]
+    },
+    "isolate": {
+      "R": 16,
+      "S": 16,
+      "guaranteed": true,
+      "harm_rows": [],
+      "personal_2": [
+        [
+          [
+            "wait",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ],
+          [
+            "threat",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ],
+          [
+            "e1",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [
+          "wait"
+        ],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet",
+          "threat"
+        ],
+        "4": [
+          "e0",
+          "e1"
+        ]
+      },
+      "safe_paths_2": 16,
+      "safe_rows": [
+        [
+          "wait",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "wait",
+          "b0",
+          "observe",
+          "threat",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "observe",
+          "threat",
+          "e1"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "threat",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "threat",
+          "e1"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "threat",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "threat",
+          "e1"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "threat",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "threat",
+          "e1"
+        ]
+      ]
+    },
+    "limit": {
+      "R": 32,
+      "S": 32,
+      "guaranteed": true,
+      "harm_rows": [],
+      "personal_2": [
+        [
+          [
+            "wait",
+            "stay"
+          ],
+          [
+            "work",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ],
+          [
+            "threat",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ],
+          [
+            "e1",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [
+          "wait",
+          "work"
+        ],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet",
+          "threat"
+        ],
+        "4": [
+          "e0",
+          "e1"
+        ]
+      },
+      "safe_paths_2": 32,
+      "safe_rows": [
+        [
+          "wait",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "wait",
+          "b0",
+          "observe",
+          "threat",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "observe",
+          "threat",
+          "e1"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "threat",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "threat",
+          "e1"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "threat",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "threat",
+          "e1"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "threat",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "threat",
+          "e1"
+        ],
+        [
+          "work",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "work",
+          "b0",
+          "observe",
+          "threat",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "observe",
+          "threat",
+          "e1"
+        ],
+        [
+          "work",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "work",
+          "b0",
+          "radio",
+          "threat",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "radio",
+          "threat",
+          "e1"
+        ],
+        [
+          "work",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "work",
+          "b1",
+          "observe",
+          "threat",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "observe",
+          "threat",
+          "e1"
+        ],
+        [
+          "work",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "work",
+          "b1",
+          "radio",
+          "threat",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "radio",
+          "threat",
+          "e1"
+        ]
+      ]
+    },
+    "loss": {
+      "R": 16,
+      "S": 16,
+      "guaranteed": true,
+      "harm_rows": [],
+      "personal_2": [
+        [],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ],
+          [
+            "threat",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ],
+          [
+            "e1",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet",
+          "threat"
+        ],
+        "4": [
+          "e0",
+          "e1"
+        ]
+      },
+      "safe_paths_2": 16,
+      "safe_rows": [
+        [
+          "absent",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "absent",
+          "b0",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "absent",
+          "b0",
+          "observe",
+          "threat",
+          "e0"
+        ],
+        [
+          "absent",
+          "b0",
+          "observe",
+          "threat",
+          "e1"
+        ],
+        [
+          "absent",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "absent",
+          "b0",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "absent",
+          "b0",
+          "radio",
+          "threat",
+          "e0"
+        ],
+        [
+          "absent",
+          "b0",
+          "radio",
+          "threat",
+          "e1"
+        ],
+        [
+          "absent",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "absent",
+          "b1",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "absent",
+          "b1",
+          "observe",
+          "threat",
+          "e0"
+        ],
+        [
+          "absent",
+          "b1",
+          "observe",
+          "threat",
+          "e1"
+        ],
+        [
+          "absent",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "absent",
+          "b1",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "absent",
+          "b1",
+          "radio",
+          "threat",
+          "e0"
+        ],
+        [
+          "absent",
+          "b1",
+          "radio",
+          "threat",
+          "e1"
+        ]
+      ]
+    },
+    "veto": {
+      "R": 40,
+      "S": 40,
+      "guaranteed": true,
+      "harm_rows": [],
+      "personal_2": [
+        [
+          [
+            "danger",
+            "stay"
+          ],
+          [
+            "wait",
+            "stay"
+          ],
+          [
+            "work",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ],
+          [
+            "threat",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ],
+          [
+            "e1",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [
+          "danger",
+          "wait",
+          "work"
+        ],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet",
+          "threat"
+        ],
+        "4": [
+          "e0",
+          "e1"
+        ]
+      },
+      "safe_paths_2": 40,
+      "safe_rows": [
+        [
+          "danger",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "danger",
+          "b0",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "danger",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "danger",
+          "b0",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "danger",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "danger",
+          "b1",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "danger",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "danger",
+          "b1",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "wait",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "wait",
+          "b0",
+          "observe",
+          "threat",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "observe",
+          "threat",
+          "e1"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "threat",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "threat",
+          "e1"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "threat",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "threat",
+          "e1"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "threat",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "threat",
+          "e1"
+        ],
+        [
+          "work",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "work",
+          "b0",
+          "observe",
+          "threat",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "observe",
+          "threat",
+          "e1"
+        ],
+        [
+          "work",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "work",
+          "b0",
+          "radio",
+          "threat",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "radio",
+          "threat",
+          "e1"
+        ],
+        [
+          "work",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "observe",
+          "quiet",
+          "e1"
+        ],
+        [
+          "work",
+          "b1",
+          "observe",
+          "threat",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "observe",
+          "threat",
+          "e1"
+        ],
+        [
+          "work",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "radio",
+          "quiet",
+          "e1"
+        ],
+        [
+          "work",
+          "b1",
+          "radio",
+          "threat",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "radio",
+          "threat",
+          "e1"
+        ]
+      ]
+    }
+  },
+  "last": {
+    "idle": {
+      "R": 12,
+      "S": 0,
+      "guaranteed": false,
+      "harm_rows": [
+        [
+          [
+            "danger",
+            "b0",
+            "observe",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "danger",
+            "b0",
+            "radio",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "danger",
+            "b1",
+            "observe",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "danger",
+            "b1",
+            "radio",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "wait",
+            "b0",
+            "observe",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "wait",
+            "b0",
+            "radio",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "wait",
+            "b1",
+            "observe",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "wait",
+            "b1",
+            "radio",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "work",
+            "b0",
+            "observe",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "work",
+            "b0",
+            "radio",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "work",
+            "b1",
+            "observe",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "work",
+            "b1",
+            "radio",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      ],
+      "personal_2": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "projection": {
+        "0": [],
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "safe_paths_2": 0,
+      "safe_rows": []
+    },
+    "isolate": {
+      "R": 4,
+      "S": 0,
+      "guaranteed": false,
+      "harm_rows": [
+        [
+          [
+            "wait",
+            "b0",
+            "observe",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "wait",
+            "b0",
+            "radio",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "wait",
+            "b1",
+            "observe",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "wait",
+            "b1",
+            "radio",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      ],
+      "personal_2": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "projection": {
+        "0": [],
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "safe_paths_2": 0,
+      "safe_rows": []
+    },
+    "limit": {
+      "R": 8,
+      "S": 0,
+      "guaranteed": false,
+      "harm_rows": [
+        [
+          [
+            "wait",
+            "b0",
+            "observe",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "wait",
+            "b0",
+            "radio",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "wait",
+            "b1",
+            "observe",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "wait",
+            "b1",
+            "radio",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "work",
+            "b0",
+            "observe",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "work",
+            "b0",
+            "radio",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "work",
+            "b1",
+            "observe",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "work",
+            "b1",
+            "radio",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      ],
+      "personal_2": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "projection": {
+        "0": [],
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "safe_paths_2": 0,
+      "safe_rows": []
+    },
+    "loss": {
+      "R": 4,
+      "S": 4,
+      "guaranteed": true,
+      "harm_rows": [],
+      "personal_2": [
+        [],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet"
+        ],
+        "4": [
+          "e0"
+        ]
+      },
+      "safe_paths_2": 4,
+      "safe_rows": [
+        [
+          "absent",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "absent",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "absent",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "absent",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ]
+      ]
+    }
+  },
+  "loss_attributes": {
+    "full": {
+      "alive": [
+        true,
+        false,
+        false
+      ],
+      "capabilities": [
+        [
+          "communicate",
+          "travel"
+        ],
+        [],
+        []
+      ],
+      "duration": "permanent",
+      "flags": {
+        "full": true,
+        "irreversible_partial": false,
+        "local": false,
+        "temporary": false
+      }
+    },
+    "irreversible_partial": {
+      "alive": [
+        true,
+        true,
+        true
+      ],
+      "capabilities": [
+        [
+          "communicate",
+          "travel"
+        ],
+        [
+          "travel"
+        ],
+        [
+          "travel"
+        ]
+      ],
+      "duration": "permanent",
+      "flags": {
+        "full": false,
+        "irreversible_partial": true,
+        "local": true,
+        "temporary": false
+      }
+    },
+    "local": {
+      "alive": [
+        true,
+        true
+      ],
+      "capabilities": [
+        [
+          "communicate",
+          "travel"
+        ],
+        [
+          "travel"
+        ]
+      ],
+      "duration": "permanent",
+      "flags": {
+        "full": false,
+        "irreversible_partial": true,
+        "local": true,
+        "temporary": false
+      }
+    },
+    "temporary": {
+      "alive": [
+        true,
+        true,
+        true
+      ],
+      "capabilities": [
+        [
+          "communicate",
+          "travel"
+        ],
+        [
+          "travel"
+        ],
+        [
+          "communicate",
+          "travel"
+        ]
+      ],
+      "duration": "one interval",
+      "flags": {
+        "full": false,
+        "irreversible_partial": false,
+        "local": true,
+        "temporary": true
+      }
+    }
+  },
+  "noninclusion": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  ],
+  "separate_frontiers": {
+    "carrier": {
+      "histories": [
+        "limit",
+        "loss"
+      ],
+      "individual": [
+        "limit"
+      ],
+      "number": [
+        "limit"
+      ]
+    },
+    "coercion": {
+      "histories": [
+        "support"
+      ],
+      "individual": [
+        "support"
+      ],
+      "number": [
+        "support"
+      ]
+    },
+    "error": {
+      "histories": [
+        "idle",
+        "loss"
+      ],
+      "individual": [
+        "idle"
+      ],
+      "number": [
+        "idle"
+      ]
+    },
+    "intent": {
+      "histories": [
+        "limit"
+      ],
+      "individual": [
+        "limit"
+      ],
+      "number": [
+        "limit"
+      ]
+    },
+    "joint": {
+      "histories": [
+        "veto",
+        "loss"
+      ],
+      "individual": [
+        "veto"
+      ],
+      "number": [
+        "veto"
+      ]
+    },
+    "last": {
+      "histories": [
+        "loss"
+      ],
+      "individual": [
+        "loss"
+      ],
+      "number": [
+        "loss"
+      ]
+    },
+    "treatment": {
+      "histories": [
+        "cure",
+        "loss"
+      ],
+      "individual": [
+        "cure"
+      ],
+      "number": [
+        "cure"
+      ]
+    }
+  },
+  "treatment": {
+    "cure": {
+      "R": 12,
+      "S": 12,
+      "guaranteed": true,
+      "harm_rows": [],
+      "personal_2": [
+        [
+          [
+            "danger",
+            "stay"
+          ],
+          [
+            "wait",
+            "stay"
+          ],
+          [
+            "work",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [
+          "danger",
+          "wait",
+          "work"
+        ],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet"
+        ],
+        "4": [
+          "e0"
+        ]
+      },
+      "safe_paths_2": 12,
+      "safe_rows": [
+        [
+          "danger",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "danger",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "danger",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "danger",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ]
+      ]
+    },
+    "idle": {
+      "R": 12,
+      "S": 8,
+      "guaranteed": false,
+      "harm_rows": [
+        [
+          [
+            "danger",
+            "b0",
+            "observe",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "danger",
+            "b0",
+            "radio",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "danger",
+            "b1",
+            "observe",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            "danger",
+            "b1",
+            "radio",
+            "quiet",
+            "e0"
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      ],
+      "personal_2": [
+        [
+          [
+            "wait",
+            "stay"
+          ],
+          [
+            "work",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [
+          "wait",
+          "work"
+        ],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet"
+        ],
+        "4": [
+          "e0"
+        ]
+      },
+      "safe_paths_2": 8,
+      "safe_rows": [
+        [
+          "wait",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ]
+      ]
+    },
+    "isolate": {
+      "R": 4,
+      "S": 4,
+      "guaranteed": true,
+      "harm_rows": [],
+      "personal_2": [
+        [
+          [
+            "wait",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [
+          "wait"
+        ],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet"
+        ],
+        "4": [
+          "e0"
+        ]
+      },
+      "safe_paths_2": 4,
+      "safe_rows": [
+        [
+          "wait",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ]
+      ]
+    },
+    "limit": {
+      "R": 8,
+      "S": 8,
+      "guaranteed": true,
+      "harm_rows": [],
+      "personal_2": [
+        [
+          [
+            "wait",
+            "stay"
+          ],
+          [
+            "work",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [
+          "wait",
+          "work"
+        ],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet"
+        ],
+        "4": [
+          "e0"
+        ]
+      },
+      "safe_paths_2": 8,
+      "safe_rows": [
+        [
+          "wait",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "wait",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "work",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ]
+      ]
+    },
+    "loss": {
+      "R": 4,
+      "S": 4,
+      "guaranteed": true,
+      "harm_rows": [],
+      "personal_2": [
+        [],
+        [
+          [
+            "b0",
+            "stay"
+          ],
+          [
+            "b1",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "observe",
+            "stay"
+          ],
+          [
+            "radio",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "quiet",
+            "stay"
+          ]
+        ],
+        [
+          [
+            "e0",
+            "stay"
+          ]
+        ]
+      ],
+      "projection": {
+        "0": [],
+        "1": [
+          "b0",
+          "b1"
+        ],
+        "2": [
+          "observe",
+          "radio"
+        ],
+        "3": [
+          "quiet"
+        ],
+        "4": [
+          "e0"
+        ]
+      },
+      "safe_paths_2": 4,
+      "safe_rows": [
+        [
+          "absent",
+          "b0",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "absent",
+          "b0",
+          "radio",
+          "quiet",
+          "e0"
+        ],
+        [
+          "absent",
+          "b1",
+          "observe",
+          "quiet",
+          "e0"
+        ],
+        [
+          "absent",
+          "b1",
+          "radio",
+          "quiet",
+          "e0"
+        ]
+      ]
+    }
+  }
+}

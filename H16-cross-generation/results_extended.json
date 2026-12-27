@@ -1,0 +1,1573 @@
+{
+  "existing_learner_training": {
+    "1": [
+      8,
+      80,
+      896,
+      10496
+    ],
+    "2": [
+      8,
+      96,
+      1408,
+      22016
+    ],
+    "3": [
+      8,
+      112,
+      2048,
+      40192
+    ]
+  },
+  "immediate": [
+    {
+      "d": 1,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 3,
+      "keep_profile": [
+        8,
+        64,
+        512,
+        4096
+      ],
+      "keep_step": 8,
+      "label": "tie",
+      "loss_B_projection": 4,
+      "loss_profile": [
+        8,
+        64,
+        512,
+        4096
+      ],
+      "loss_step": 8,
+      "r": 0,
+      "s": 0
+    },
+    {
+      "d": 1,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 4,
+      "keep_profile": [
+        10,
+        100,
+        1000,
+        10000
+      ],
+      "keep_step": 10,
+      "label": "keep",
+      "loss_B_projection": 4,
+      "loss_profile": [
+        8,
+        64,
+        512,
+        4096
+      ],
+      "loss_step": 8,
+      "r": 0,
+      "s": 1
+    },
+    {
+      "d": 1,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 5,
+      "keep_profile": [
+        12,
+        144,
+        1728,
+        20736
+      ],
+      "keep_step": 12,
+      "label": "keep",
+      "loss_B_projection": 4,
+      "loss_profile": [
+        8,
+        64,
+        512,
+        4096
+      ],
+      "loss_step": 8,
+      "r": 0,
+      "s": 2
+    },
+    {
+      "d": 1,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 6,
+      "keep_profile": [
+        14,
+        196,
+        2744,
+        38416
+      ],
+      "keep_step": 14,
+      "label": "keep",
+      "loss_B_projection": 4,
+      "loss_profile": [
+        8,
+        64,
+        512,
+        4096
+      ],
+      "loss_step": 8,
+      "r": 0,
+      "s": 3
+    },
+    {
+      "d": 1,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 5,
+      "keep_profile": [
+        12,
+        144,
+        1728,
+        20736
+      ],
+      "keep_step": 12,
+      "label": "keep",
+      "loss_B_projection": 4,
+      "loss_profile": [
+        8,
+        64,
+        512,
+        4096
+      ],
+      "loss_step": 8,
+      "r": 1,
+      "s": 1
+    },
+    {
+      "d": 1,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 6,
+      "keep_profile": [
+        14,
+        196,
+        2744,
+        38416
+      ],
+      "keep_step": 14,
+      "label": "keep",
+      "loss_B_projection": 4,
+      "loss_profile": [
+        8,
+        64,
+        512,
+        4096
+      ],
+      "loss_step": 8,
+      "r": 1,
+      "s": 2
+    },
+    {
+      "d": 1,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 7,
+      "keep_profile": [
+        16,
+        256,
+        4096,
+        65536
+      ],
+      "keep_step": 16,
+      "label": "keep",
+      "loss_B_projection": 4,
+      "loss_profile": [
+        8,
+        64,
+        512,
+        4096
+      ],
+      "loss_step": 8,
+      "r": 1,
+      "s": 3
+    },
+    {
+      "d": 1,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 7,
+      "keep_profile": [
+        16,
+        256,
+        4096,
+        65536
+      ],
+      "keep_step": 16,
+      "label": "keep",
+      "loss_B_projection": 4,
+      "loss_profile": [
+        8,
+        64,
+        512,
+        4096
+      ],
+      "loss_step": 8,
+      "r": 2,
+      "s": 2
+    },
+    {
+      "d": 1,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 8,
+      "keep_profile": [
+        18,
+        324,
+        5832,
+        104976
+      ],
+      "keep_step": 18,
+      "label": "keep",
+      "loss_B_projection": 4,
+      "loss_profile": [
+        8,
+        64,
+        512,
+        4096
+      ],
+      "loss_step": 8,
+      "r": 2,
+      "s": 3
+    },
+    {
+      "d": 1,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 9,
+      "keep_profile": [
+        20,
+        400,
+        8000,
+        160000
+      ],
+      "keep_step": 20,
+      "label": "keep",
+      "loss_B_projection": 4,
+      "loss_profile": [
+        8,
+        64,
+        512,
+        4096
+      ],
+      "loss_step": 8,
+      "r": 3,
+      "s": 3
+    },
+    {
+      "d": 2,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 3,
+      "keep_profile": [
+        8,
+        64,
+        512,
+        4096
+      ],
+      "keep_step": 8,
+      "label": "loss",
+      "loss_B_projection": 5,
+      "loss_profile": [
+        10,
+        100,
+        1000,
+        10000
+      ],
+      "loss_step": 10,
+      "r": 0,
+      "s": 0
+    },
+    {
+      "d": 2,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 4,
+      "keep_profile": [
+        10,
+        100,
+        1000,
+        10000
+      ],
+      "keep_step": 10,
+      "label": "tie",
+      "loss_B_projection": 5,
+      "loss_profile": [
+        10,
+        100,
+        1000,
+        10000
+      ],
+      "loss_step": 10,
+      "r": 0,
+      "s": 1
+    },
+    {
+      "d": 2,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 5,
+      "keep_profile": [
+        12,
+        144,
+        1728,
+        20736
+      ],
+      "keep_step": 12,
+      "label": "keep",
+      "loss_B_projection": 5,
+      "loss_profile": [
+        10,
+        100,
+        1000,
+        10000
+      ],
+      "loss_step": 10,
+      "r": 0,
+      "s": 2
+    },
+    {
+      "d": 2,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 6,
+      "keep_profile": [
+        14,
+        196,
+        2744,
+        38416
+      ],
+      "keep_step": 14,
+      "label": "keep",
+      "loss_B_projection": 5,
+      "loss_profile": [
+        10,
+        100,
+        1000,
+        10000
+      ],
+      "loss_step": 10,
+      "r": 0,
+      "s": 3
+    },
+    {
+      "d": 2,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 5,
+      "keep_profile": [
+        12,
+        144,
+        1728,
+        20736
+      ],
+      "keep_step": 12,
+      "label": "keep",
+      "loss_B_projection": 5,
+      "loss_profile": [
+        10,
+        100,
+        1000,
+        10000
+      ],
+      "loss_step": 10,
+      "r": 1,
+      "s": 1
+    },
+    {
+      "d": 2,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 6,
+      "keep_profile": [
+        14,
+        196,
+        2744,
+        38416
+      ],
+      "keep_step": 14,
+      "label": "keep",
+      "loss_B_projection": 5,
+      "loss_profile": [
+        10,
+        100,
+        1000,
+        10000
+      ],
+      "loss_step": 10,
+      "r": 1,
+      "s": 2
+    },
+    {
+      "d": 2,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 7,
+      "keep_profile": [
+        16,
+        256,
+        4096,
+        65536
+      ],
+      "keep_step": 16,
+      "label": "keep",
+      "loss_B_projection": 5,
+      "loss_profile": [
+        10,
+        100,
+        1000,
+        10000
+      ],
+      "loss_step": 10,
+      "r": 1,
+      "s": 3
+    },
+    {
+      "d": 2,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 7,
+      "keep_profile": [
+        16,
+        256,
+        4096,
+        65536
+      ],
+      "keep_step": 16,
+      "label": "keep",
+      "loss_B_projection": 5,
+      "loss_profile": [
+        10,
+        100,
+        1000,
+        10000
+      ],
+      "loss_step": 10,
+      "r": 2,
+      "s": 2
+    },
+    {
+      "d": 2,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 8,
+      "keep_profile": [
+        18,
+        324,
+        5832,
+        104976
+      ],
+      "keep_step": 18,
+      "label": "keep",
+      "loss_B_projection": 5,
+      "loss_profile": [
+        10,
+        100,
+        1000,
+        10000
+      ],
+      "loss_step": 10,
+      "r": 2,
+      "s": 3
+    },
+    {
+      "d": 2,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 9,
+      "keep_profile": [
+        20,
+        400,
+        8000,
+        160000
+      ],
+      "keep_step": 20,
+      "label": "keep",
+      "loss_B_projection": 5,
+      "loss_profile": [
+        10,
+        100,
+        1000,
+        10000
+      ],
+      "loss_step": 10,
+      "r": 3,
+      "s": 3
+    },
+    {
+      "d": 3,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 3,
+      "keep_profile": [
+        8,
+        64,
+        512,
+        4096
+      ],
+      "keep_step": 8,
+      "label": "loss",
+      "loss_B_projection": 6,
+      "loss_profile": [
+        12,
+        144,
+        1728,
+        20736
+      ],
+      "loss_step": 12,
+      "r": 0,
+      "s": 0
+    },
+    {
+      "d": 3,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 4,
+      "keep_profile": [
+        10,
+        100,
+        1000,
+        10000
+      ],
+      "keep_step": 10,
+      "label": "loss",
+      "loss_B_projection": 6,
+      "loss_profile": [
+        12,
+        144,
+        1728,
+        20736
+      ],
+      "loss_step": 12,
+      "r": 0,
+      "s": 1
+    },
+    {
+      "d": 3,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 5,
+      "keep_profile": [
+        12,
+        144,
+        1728,
+        20736
+      ],
+      "keep_step": 12,
+      "label": "tie",
+      "loss_B_projection": 6,
+      "loss_profile": [
+        12,
+        144,
+        1728,
+        20736
+      ],
+      "loss_step": 12,
+      "r": 0,
+      "s": 2
+    },
+    {
+      "d": 3,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 6,
+      "keep_profile": [
+        14,
+        196,
+        2744,
+        38416
+      ],
+      "keep_step": 14,
+      "label": "keep",
+      "loss_B_projection": 6,
+      "loss_profile": [
+        12,
+        144,
+        1728,
+        20736
+      ],
+      "loss_step": 12,
+      "r": 0,
+      "s": 3
+    },
+    {
+      "d": 3,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 5,
+      "keep_profile": [
+        12,
+        144,
+        1728,
+        20736
+      ],
+      "keep_step": 12,
+      "label": "tie",
+      "loss_B_projection": 6,
+      "loss_profile": [
+        12,
+        144,
+        1728,
+        20736
+      ],
+      "loss_step": 12,
+      "r": 1,
+      "s": 1
+    },
+    {
+      "d": 3,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 6,
+      "keep_profile": [
+        14,
+        196,
+        2744,
+        38416
+      ],
+      "keep_step": 14,
+      "label": "keep",
+      "loss_B_projection": 6,
+      "loss_profile": [
+        12,
+        144,
+        1728,
+        20736
+      ],
+      "loss_step": 12,
+      "r": 1,
+      "s": 2
+    },
+    {
+      "d": 3,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 7,
+      "keep_profile": [
+        16,
+        256,
+        4096,
+        65536
+      ],
+      "keep_step": 16,
+      "label": "keep",
+      "loss_B_projection": 6,
+      "loss_profile": [
+        12,
+        144,
+        1728,
+        20736
+      ],
+      "loss_step": 12,
+      "r": 1,
+      "s": 3
+    },
+    {
+      "d": 3,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 7,
+      "keep_profile": [
+        16,
+        256,
+        4096,
+        65536
+      ],
+      "keep_step": 16,
+      "label": "keep",
+      "loss_B_projection": 6,
+      "loss_profile": [
+        12,
+        144,
+        1728,
+        20736
+      ],
+      "loss_step": 12,
+      "r": 2,
+      "s": 2
+    },
+    {
+      "d": 3,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 8,
+      "keep_profile": [
+        18,
+        324,
+        5832,
+        104976
+      ],
+      "keep_step": 18,
+      "label": "keep",
+      "loss_B_projection": 6,
+      "loss_profile": [
+        12,
+        144,
+        1728,
+        20736
+      ],
+      "loss_step": 12,
+      "r": 2,
+      "s": 3
+    },
+    {
+      "d": 3,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 9,
+      "keep_profile": [
+        20,
+        400,
+        8000,
+        160000
+      ],
+      "keep_step": 20,
+      "label": "keep",
+      "loss_B_projection": 6,
+      "loss_profile": [
+        12,
+        144,
+        1728,
+        20736
+      ],
+      "loss_step": 12,
+      "r": 3,
+      "s": 3
+    },
+    {
+      "d": 4,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 3,
+      "keep_profile": [
+        8,
+        64,
+        512,
+        4096
+      ],
+      "keep_step": 8,
+      "label": "loss",
+      "loss_B_projection": 7,
+      "loss_profile": [
+        14,
+        196,
+        2744,
+        38416
+      ],
+      "loss_step": 14,
+      "r": 0,
+      "s": 0
+    },
+    {
+      "d": 4,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 4,
+      "keep_profile": [
+        10,
+        100,
+        1000,
+        10000
+      ],
+      "keep_step": 10,
+      "label": "loss",
+      "loss_B_projection": 7,
+      "loss_profile": [
+        14,
+        196,
+        2744,
+        38416
+      ],
+      "loss_step": 14,
+      "r": 0,
+      "s": 1
+    },
+    {
+      "d": 4,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 5,
+      "keep_profile": [
+        12,
+        144,
+        1728,
+        20736
+      ],
+      "keep_step": 12,
+      "label": "loss",
+      "loss_B_projection": 7,
+      "loss_profile": [
+        14,
+        196,
+        2744,
+        38416
+      ],
+      "loss_step": 14,
+      "r": 0,
+      "s": 2
+    },
+    {
+      "d": 4,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 6,
+      "keep_profile": [
+        14,
+        196,
+        2744,
+        38416
+      ],
+      "keep_step": 14,
+      "label": "tie",
+      "loss_B_projection": 7,
+      "loss_profile": [
+        14,
+        196,
+        2744,
+        38416
+      ],
+      "loss_step": 14,
+      "r": 0,
+      "s": 3
+    },
+    {
+      "d": 4,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 5,
+      "keep_profile": [
+        12,
+        144,
+        1728,
+        20736
+      ],
+      "keep_step": 12,
+      "label": "loss",
+      "loss_B_projection": 7,
+      "loss_profile": [
+        14,
+        196,
+        2744,
+        38416
+      ],
+      "loss_step": 14,
+      "r": 1,
+      "s": 1
+    },
+    {
+      "d": 4,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 6,
+      "keep_profile": [
+        14,
+        196,
+        2744,
+        38416
+      ],
+      "keep_step": 14,
+      "label": "tie",
+      "loss_B_projection": 7,
+      "loss_profile": [
+        14,
+        196,
+        2744,
+        38416
+      ],
+      "loss_step": 14,
+      "r": 1,
+      "s": 2
+    },
+    {
+      "d": 4,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 7,
+      "keep_profile": [
+        16,
+        256,
+        4096,
+        65536
+      ],
+      "keep_step": 16,
+      "label": "keep",
+      "loss_B_projection": 7,
+      "loss_profile": [
+        14,
+        196,
+        2744,
+        38416
+      ],
+      "loss_step": 14,
+      "r": 1,
+      "s": 3
+    },
+    {
+      "d": 4,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 7,
+      "keep_profile": [
+        16,
+        256,
+        4096,
+        65536
+      ],
+      "keep_step": 16,
+      "label": "keep",
+      "loss_B_projection": 7,
+      "loss_profile": [
+        14,
+        196,
+        2744,
+        38416
+      ],
+      "loss_step": 14,
+      "r": 2,
+      "s": 2
+    },
+    {
+      "d": 4,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 8,
+      "keep_profile": [
+        18,
+        324,
+        5832,
+        104976
+      ],
+      "keep_step": 18,
+      "label": "keep",
+      "loss_B_projection": 7,
+      "loss_profile": [
+        14,
+        196,
+        2744,
+        38416
+      ],
+      "loss_step": 14,
+      "r": 2,
+      "s": 3
+    },
+    {
+      "d": 4,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 9,
+      "keep_profile": [
+        20,
+        400,
+        8000,
+        160000
+      ],
+      "keep_step": 20,
+      "label": "keep",
+      "loss_B_projection": 7,
+      "loss_profile": [
+        14,
+        196,
+        2744,
+        38416
+      ],
+      "loss_step": 14,
+      "r": 3,
+      "s": 3
+    },
+    {
+      "d": 5,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 3,
+      "keep_profile": [
+        8,
+        64,
+        512,
+        4096
+      ],
+      "keep_step": 8,
+      "label": "loss",
+      "loss_B_projection": 8,
+      "loss_profile": [
+        16,
+        256,
+        4096,
+        65536
+      ],
+      "loss_step": 16,
+      "r": 0,
+      "s": 0
+    },
+    {
+      "d": 5,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 4,
+      "keep_profile": [
+        10,
+        100,
+        1000,
+        10000
+      ],
+      "keep_step": 10,
+      "label": "loss",
+      "loss_B_projection": 8,
+      "loss_profile": [
+        16,
+        256,
+        4096,
+        65536
+      ],
+      "loss_step": 16,
+      "r": 0,
+      "s": 1
+    },
+    {
+      "d": 5,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 5,
+      "keep_profile": [
+        12,
+        144,
+        1728,
+        20736
+      ],
+      "keep_step": 12,
+      "label": "loss",
+      "loss_B_projection": 8,
+      "loss_profile": [
+        16,
+        256,
+        4096,
+        65536
+      ],
+      "loss_step": 16,
+      "r": 0,
+      "s": 2
+    },
+    {
+      "d": 5,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 6,
+      "keep_profile": [
+        14,
+        196,
+        2744,
+        38416
+      ],
+      "keep_step": 14,
+      "label": "loss",
+      "loss_B_projection": 8,
+      "loss_profile": [
+        16,
+        256,
+        4096,
+        65536
+      ],
+      "loss_step": 16,
+      "r": 0,
+      "s": 3
+    },
+    {
+      "d": 5,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 5,
+      "keep_profile": [
+        12,
+        144,
+        1728,
+        20736
+      ],
+      "keep_step": 12,
+      "label": "loss",
+      "loss_B_projection": 8,
+      "loss_profile": [
+        16,
+        256,
+        4096,
+        65536
+      ],
+      "loss_step": 16,
+      "r": 1,
+      "s": 1
+    },
+    {
+      "d": 5,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 6,
+      "keep_profile": [
+        14,
+        196,
+        2744,
+        38416
+      ],
+      "keep_step": 14,
+      "label": "loss",
+      "loss_B_projection": 8,
+      "loss_profile": [
+        16,
+        256,
+        4096,
+        65536
+      ],
+      "loss_step": 16,
+      "r": 1,
+      "s": 2
+    },
+    {
+      "d": 5,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 7,
+      "keep_profile": [
+        16,
+        256,
+        4096,
+        65536
+      ],
+      "keep_step": 16,
+      "label": "tie",
+      "loss_B_projection": 8,
+      "loss_profile": [
+        16,
+        256,
+        4096,
+        65536
+      ],
+      "loss_step": 16,
+      "r": 1,
+      "s": 3
+    },
+    {
+      "d": 5,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 7,
+      "keep_profile": [
+        16,
+        256,
+        4096,
+        65536
+      ],
+      "keep_step": 16,
+      "label": "tie",
+      "loss_B_projection": 8,
+      "loss_profile": [
+        16,
+        256,
+        4096,
+        65536
+      ],
+      "loss_step": 16,
+      "r": 2,
+      "s": 2
+    },
+    {
+      "d": 5,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 8,
+      "keep_profile": [
+        18,
+        324,
+        5832,
+        104976
+      ],
+      "keep_step": 18,
+      "label": "keep",
+      "loss_B_projection": 8,
+      "loss_profile": [
+        16,
+        256,
+        4096,
+        65536
+      ],
+      "loss_step": 16,
+      "r": 2,
+      "s": 3
+    },
+    {
+      "d": 5,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 9,
+      "keep_profile": [
+        20,
+        400,
+        8000,
+        160000
+      ],
+      "keep_step": 20,
+      "label": "keep",
+      "loss_B_projection": 8,
+      "loss_profile": [
+        16,
+        256,
+        4096,
+        65536
+      ],
+      "loss_step": 16,
+      "r": 3,
+      "s": 3
+    },
+    {
+      "d": 6,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 3,
+      "keep_profile": [
+        8,
+        64,
+        512,
+        4096
+      ],
+      "keep_step": 8,
+      "label": "loss",
+      "loss_B_projection": 9,
+      "loss_profile": [
+        18,
+        324,
+        5832,
+        104976
+      ],
+      "loss_step": 18,
+      "r": 0,
+      "s": 0
+    },
+    {
+      "d": 6,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 4,
+      "keep_profile": [
+        10,
+        100,
+        1000,
+        10000
+      ],
+      "keep_step": 10,
+      "label": "loss",
+      "loss_B_projection": 9,
+      "loss_profile": [
+        18,
+        324,
+        5832,
+        104976
+      ],
+      "loss_step": 18,
+      "r": 0,
+      "s": 1
+    },
+    {
+      "d": 6,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 5,
+      "keep_profile": [
+        12,
+        144,
+        1728,
+        20736
+      ],
+      "keep_step": 12,
+      "label": "loss",
+      "loss_B_projection": 9,
+      "loss_profile": [
+        18,
+        324,
+        5832,
+        104976
+      ],
+      "loss_step": 18,
+      "r": 0,
+      "s": 2
+    },
+    {
+      "d": 6,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 6,
+      "keep_profile": [
+        14,
+        196,
+        2744,
+        38416
+      ],
+      "keep_step": 14,
+      "label": "loss",
+      "loss_B_projection": 9,
+      "loss_profile": [
+        18,
+        324,
+        5832,
+        104976
+      ],
+      "loss_step": 18,
+      "r": 0,
+      "s": 3
+    },
+    {
+      "d": 6,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 5,
+      "keep_profile": [
+        12,
+        144,
+        1728,
+        20736
+      ],
+      "keep_step": 12,
+      "label": "loss",
+      "loss_B_projection": 9,
+      "loss_profile": [
+        18,
+        324,
+        5832,
+        104976
+      ],
+      "loss_step": 18,
+      "r": 1,
+      "s": 1
+    },
+    {
+      "d": 6,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 6,
+      "keep_profile": [
+        14,
+        196,
+        2744,
+        38416
+      ],
+      "keep_step": 14,
+      "label": "loss",
+      "loss_B_projection": 9,
+      "loss_profile": [
+        18,
+        324,
+        5832,
+        104976
+      ],
+      "loss_step": 18,
+      "r": 1,
+      "s": 2
+    },
+    {
+      "d": 6,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 7,
+      "keep_profile": [
+        16,
+        256,
+        4096,
+        65536
+      ],
+      "keep_step": 16,
+      "label": "loss",
+      "loss_B_projection": 9,
+      "loss_profile": [
+        18,
+        324,
+        5832,
+        104976
+      ],
+      "loss_step": 18,
+      "r": 1,
+      "s": 3
+    },
+    {
+      "d": 6,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 7,
+      "keep_profile": [
+        16,
+        256,
+        4096,
+        65536
+      ],
+      "keep_step": 16,
+      "label": "loss",
+      "loss_B_projection": 9,
+      "loss_profile": [
+        18,
+        324,
+        5832,
+        104976
+      ],
+      "loss_step": 18,
+      "r": 2,
+      "s": 2
+    },
+    {
+      "d": 6,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 8,
+      "keep_profile": [
+        18,
+        324,
+        5832,
+        104976
+      ],
+      "keep_step": 18,
+      "label": "tie",
+      "loss_B_projection": 9,
+      "loss_profile": [
+        18,
+        324,
+        5832,
+        104976
+      ],
+      "loss_step": 18,
+      "r": 2,
+      "s": 3
+    },
+    {
+      "d": 6,
+      "guaranteed_B_actions": 1,
+      "keep_B_projection": 9,
+      "keep_profile": [
+        20,
+        400,
+        8000,
+        160000
+      ],
+      "keep_step": 20,
+      "label": "keep",
+      "loss_B_projection": 9,
+      "loss_profile": [
+        18,
+        324,
+        5832,
+        104976
+      ],
+      "loss_step": 18,
+      "r": 3,
+      "s": 3
+    }
+  ],
+  "new_participant": {
+    "cases": [
+      {
+        "create": [
+          6,
+          120,
+          2400,
+          48000
+        ],
+        "d": 2,
+        "keep": [
+          10,
+          100,
+          1000,
+          10000
+        ],
+        "loss": [
+          10,
+          100,
+          1000,
+          10000
+        ],
+        "m": 2,
+        "r": 0,
+        "s": 1
+      },
+      {
+        "create": [
+          6,
+          216,
+          7776,
+          279936
+        ],
+        "d": 2,
+        "keep": [
+          12,
+          144,
+          1728,
+          20736
+        ],
+        "loss": [
+          10,
+          100,
+          1000,
+          10000
+        ],
+        "m": 3,
+        "r": 1,
+        "s": 1
+      },
+      {
+        "create": [
+          6,
+          144,
+          3456,
+          82944
+        ],
+        "d": 3,
+        "keep": [
+          12,
+          144,
+          1728,
+          20736
+        ],
+        "loss": [
+          12,
+          144,
+          1728,
+          20736
+        ],
+        "m": 2,
+        "r": 0,
+        "s": 2
+      },
+      {
+        "create": [
+          6,
+          96,
+          1536,
+          24576
+        ],
+        "d": 1,
+        "keep": [
+          8,
+          64,
+          512,
+          4096
+        ],
+        "loss": [
+          8,
+          64,
+          512,
+          4096
+        ],
+        "m": 2,
+        "r": 0,
+        "s": 0
+      },
+      {
+        "create": [
+          6,
+          96,
+          1536,
+          24576
+        ],
+        "d": 2,
+        "keep": [
+          8,
+          64,
+          512,
+          4096
+        ],
+        "loss": [
+          10,
+          100,
+          1000,
+          10000
+        ],
+        "m": 2,
+        "r": 0,
+        "s": 0
+      },
+      {
+        "create": [
+          6,
+          168,
+          4704,
+          131712
+        ],
+        "d": 5,
+        "keep": [
+          14,
+          196,
+          2744,
+          38416
+        ],
+        "loss": [
+          16,
+          256,
+          4096,
+          65536
+        ],
+        "m": 2,
+        "r": 1,
+        "s": 2
+      }
+    ],
+    "note": "create keeps K alive (step 0 K is busy creating; K' joins at step 2); loss removes K"
+  },
+  "no_training": {
+    "1": [
+      8,
+      64,
+      512,
+      4096
+    ],
+    "2": [
+      8,
+      64,
+      512,
+      4096
+    ],
+    "3": [
+      8,
+      64,
+      512,
+      4096
+    ]
+  }
+}

@@ -1,0 +1,4240 @@
+{
+  "losses": {
+    "both": 13824,
+    "origin": 13824,
+    "overlap": 9728,
+    "transfer": 9728
+  },
+  "models": {
+    "blocked": {
+      "every_common": false,
+      "first": 0,
+      "profile": [
+        {
+          "F_a": 4,
+          "F_b": 4,
+          "a_parents": 1,
+          "a_parents_with_action_2": 0,
+          "common": 1,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [],
+          "personal_b_a": [
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            },
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            }
+          ],
+          "ratio": "1",
+          "suffix_b_a_multiplicity": [
+            [
+              1,
+              1,
+              4
+            ]
+          ],
+          "t": 0,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 16,
+          "F_b": 16,
+          "a_parents": 4,
+          "a_parents_with_action_2": 0,
+          "common": 4,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              4,
+              [],
+              4
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 4,
+              "B": 4
+            },
+            {
+              "A": 4,
+              "B": 4
+            }
+          ],
+          "ratio": "1",
+          "suffix_b_a_multiplicity": [
+            [
+              4,
+              4,
+              4
+            ]
+          ],
+          "t": 1,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 64,
+          "F_b": 64,
+          "a_parents": 16,
+          "a_parents_with_action_2": 0,
+          "common": 16,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              4,
+              [],
+              16
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 8,
+              "B": 8
+            },
+            {
+              "A": 8,
+              "B": 8
+            }
+          ],
+          "ratio": "1",
+          "suffix_b_a_multiplicity": [
+            [
+              16,
+              16,
+              4
+            ]
+          ],
+          "t": 2,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 256,
+          "F_b": 256,
+          "a_parents": 64,
+          "a_parents_with_action_2": 0,
+          "common": 64,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              4,
+              [],
+              64
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 16,
+              "B": 16
+            },
+            {
+              "A": 16,
+              "B": 16
+            }
+          ],
+          "ratio": "1",
+          "suffix_b_a_multiplicity": [
+            [
+              64,
+              64,
+              4
+            ]
+          ],
+          "t": 3,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 1024,
+          "F_b": 1024,
+          "a_parents": 256,
+          "a_parents_with_action_2": 0,
+          "common": 256,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              4,
+              [],
+              256
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 32,
+              "B": 32
+            },
+            {
+              "A": 32,
+              "B": 32
+            }
+          ],
+          "ratio": "1",
+          "suffix_b_a_multiplicity": [
+            [
+              256,
+              256,
+              4
+            ]
+          ],
+          "t": 4,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        }
+      ],
+      "stable": 0,
+      "strong": false,
+      "weak": false
+    },
+    "brief": {
+      "every_common": false,
+      "first": null,
+      "profile": [
+        {
+          "F_a": 1,
+          "F_b": 4,
+          "a_parents": 1,
+          "a_parents_with_action_2": 0,
+          "common": 1,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [],
+          "personal_b_a": [
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            },
+            {
+              "A": 1,
+              "B": 1,
+              "k": 1
+            }
+          ],
+          "ratio": "1/4",
+          "suffix_b_a_multiplicity": [
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "t": 0,
+          "unmatched_b_a": [
+            3,
+            0
+          ]
+        },
+        {
+          "F_a": 9,
+          "F_b": 16,
+          "a_parents": 1,
+          "a_parents_with_action_2": 1,
+          "common": 1,
+          "gain": 1,
+          "matched_difference": 5,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              9,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              1
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 4,
+              "B": 4
+            },
+            {
+              "A": 3,
+              "B": 3
+            }
+          ],
+          "ratio": "9/16",
+          "suffix_b_a_multiplicity": [
+            [
+              4,
+              9,
+              1
+            ]
+          ],
+          "t": 1,
+          "unmatched_b_a": [
+            12,
+            0
+          ]
+        },
+        {
+          "F_a": 36,
+          "F_b": 64,
+          "a_parents": 9,
+          "a_parents_with_action_2": 0,
+          "common": 4,
+          "gain": 0,
+          "matched_difference": 20,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              4,
+              [],
+              4
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 8,
+              "B": 8
+            },
+            {
+              "A": 6,
+              "B": 6
+            }
+          ],
+          "ratio": "9/16",
+          "suffix_b_a_multiplicity": [
+            [
+              16,
+              36,
+              1
+            ]
+          ],
+          "t": 2,
+          "unmatched_b_a": [
+            48,
+            0
+          ]
+        },
+        {
+          "F_a": 144,
+          "F_b": 256,
+          "a_parents": 36,
+          "a_parents_with_action_2": 0,
+          "common": 16,
+          "gain": 0,
+          "matched_difference": 80,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              4,
+              [],
+              16
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 16,
+              "B": 16
+            },
+            {
+              "A": 12,
+              "B": 12
+            }
+          ],
+          "ratio": "9/16",
+          "suffix_b_a_multiplicity": [
+            [
+              64,
+              144,
+              1
+            ]
+          ],
+          "t": 3,
+          "unmatched_b_a": [
+            192,
+            0
+          ]
+        },
+        {
+          "F_a": 576,
+          "F_b": 1024,
+          "a_parents": 144,
+          "a_parents_with_action_2": 0,
+          "common": 64,
+          "gain": 0,
+          "matched_difference": 320,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              4,
+              [],
+              64
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 32,
+              "B": 32
+            },
+            {
+              "A": 24,
+              "B": 24
+            }
+          ],
+          "ratio": "9/16",
+          "suffix_b_a_multiplicity": [
+            [
+              256,
+              576,
+              1
+            ]
+          ],
+          "t": 4,
+          "unmatched_b_a": [
+            768,
+            0
+          ]
+        }
+      ],
+      "stable": null,
+      "strong": false,
+      "weak": false
+    },
+    "conflict": {
+      "every_common": true,
+      "first": 0,
+      "profile": [
+        {
+          "F_a": 4,
+          "F_b": 4,
+          "a_parents": 1,
+          "a_parents_with_action_2": 0,
+          "common": 1,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [],
+          "personal_b_a": [
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            },
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            }
+          ],
+          "ratio": "1",
+          "suffix_b_a_multiplicity": [
+            [
+              1,
+              1,
+              4
+            ]
+          ],
+          "t": 0,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 32,
+          "F_b": 16,
+          "a_parents": 4,
+          "a_parents_with_action_2": 4,
+          "common": 4,
+          "gain": 4,
+          "matched_difference": 16,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              8,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              4
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 4,
+              "B": 4
+            },
+            {
+              "A": 6,
+              "B": 6
+            }
+          ],
+          "ratio": "2",
+          "suffix_b_a_multiplicity": [
+            [
+              4,
+              8,
+              4
+            ]
+          ],
+          "t": 1,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 256,
+          "F_b": 64,
+          "a_parents": 32,
+          "a_parents_with_action_2": 32,
+          "common": 16,
+          "gain": 16,
+          "matched_difference": 192,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              8,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              16
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 8,
+              "B": 8
+            },
+            {
+              "A": 18,
+              "B": 18
+            }
+          ],
+          "ratio": "4",
+          "suffix_b_a_multiplicity": [
+            [
+              16,
+              64,
+              4
+            ]
+          ],
+          "t": 2,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 2048,
+          "F_b": 256,
+          "a_parents": 256,
+          "a_parents_with_action_2": 256,
+          "common": 64,
+          "gain": 64,
+          "matched_difference": 1792,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              8,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              64
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 16,
+              "B": 16
+            },
+            {
+              "A": 54,
+              "B": 54
+            }
+          ],
+          "ratio": "8",
+          "suffix_b_a_multiplicity": [
+            [
+              64,
+              512,
+              4
+            ]
+          ],
+          "t": 3,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 16384,
+          "F_b": 1024,
+          "a_parents": 2048,
+          "a_parents_with_action_2": 2048,
+          "common": 256,
+          "gain": 256,
+          "matched_difference": 15360,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              8,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              256
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 32,
+              "B": 32
+            },
+            {
+              "A": 162,
+              "B": 162
+            }
+          ],
+          "ratio": "16",
+          "suffix_b_a_multiplicity": [
+            [
+              256,
+              4096,
+              4
+            ]
+          ],
+          "t": 4,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        }
+      ],
+      "stable": 0,
+      "strong": true,
+      "weak": true
+    },
+    "delayed": {
+      "every_common": false,
+      "first": 0,
+      "profile": [
+        {
+          "F_a": 4,
+          "F_b": 4,
+          "a_parents": 1,
+          "a_parents_with_action_2": 0,
+          "common": 1,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [],
+          "personal_b_a": [
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            },
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            }
+          ],
+          "ratio": "1",
+          "suffix_b_a_multiplicity": [
+            [
+              1,
+              1,
+              4
+            ]
+          ],
+          "t": 0,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 16,
+          "F_b": 16,
+          "a_parents": 4,
+          "a_parents_with_action_2": 0,
+          "common": 4,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              4,
+              [],
+              4
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 4,
+              "B": 4
+            },
+            {
+              "A": 4,
+              "B": 4
+            }
+          ],
+          "ratio": "1",
+          "suffix_b_a_multiplicity": [
+            [
+              4,
+              4,
+              4
+            ]
+          ],
+          "t": 1,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 192,
+          "F_b": 128,
+          "a_parents": 16,
+          "a_parents_with_action_2": 16,
+          "common": 16,
+          "gain": 16,
+          "matched_difference": 64,
+          "omega_b_a_changes_count": [
+            [
+              8,
+              12,
+              [
+                [
+                  "D",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              16
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 8,
+              "B": 8,
+              "D": 2
+            },
+            {
+              "A": 8,
+              "B": 8,
+              "D": 3
+            }
+          ],
+          "ratio": "3/2",
+          "suffix_b_a_multiplicity": [
+            [
+              32,
+              48,
+              4
+            ]
+          ],
+          "t": 2,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 2304,
+          "F_b": 1024,
+          "a_parents": 192,
+          "a_parents_with_action_2": 192,
+          "common": 128,
+          "gain": 128,
+          "matched_difference": 1280,
+          "omega_b_a_changes_count": [
+            [
+              8,
+              12,
+              [
+                [
+                  "D",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              128
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 16,
+              "B": 16,
+              "D": 4
+            },
+            {
+              "A": 16,
+              "B": 16,
+              "D": 9
+            }
+          ],
+          "ratio": "9/4",
+          "suffix_b_a_multiplicity": [
+            [
+              256,
+              576,
+              4
+            ]
+          ],
+          "t": 3,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 27648,
+          "F_b": 8192,
+          "a_parents": 2304,
+          "a_parents_with_action_2": 2304,
+          "common": 1024,
+          "gain": 1024,
+          "matched_difference": 19456,
+          "omega_b_a_changes_count": [
+            [
+              8,
+              12,
+              [
+                [
+                  "D",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              1024
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 32,
+              "B": 32,
+              "D": 8
+            },
+            {
+              "A": 32,
+              "B": 32,
+              "D": 27
+            }
+          ],
+          "ratio": "27/8",
+          "suffix_b_a_multiplicity": [
+            [
+              2048,
+              6912,
+              4
+            ]
+          ],
+          "t": 4,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        }
+      ],
+      "stable": 0,
+      "strong": false,
+      "weak": false
+    },
+    "expiry": {
+      "every_common": false,
+      "first": 0,
+      "profile": [
+        {
+          "F_a": 4,
+          "F_b": 4,
+          "a_parents": 1,
+          "a_parents_with_action_2": 0,
+          "common": 1,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [],
+          "personal_b_a": [
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            },
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            }
+          ],
+          "ratio": "1",
+          "suffix_b_a_multiplicity": [
+            [
+              1,
+              1,
+              4
+            ]
+          ],
+          "t": 0,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 36,
+          "F_b": 16,
+          "a_parents": 4,
+          "a_parents_with_action_2": 4,
+          "common": 4,
+          "gain": 4,
+          "matched_difference": 20,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              9,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              4
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 4,
+              "B": 4
+            },
+            {
+              "A": 6,
+              "B": 6
+            }
+          ],
+          "ratio": "9/4",
+          "suffix_b_a_multiplicity": [
+            [
+              4,
+              9,
+              4
+            ]
+          ],
+          "t": 1,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 144,
+          "F_b": 64,
+          "a_parents": 36,
+          "a_parents_with_action_2": 0,
+          "common": 16,
+          "gain": 0,
+          "matched_difference": 80,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              4,
+              [],
+              16
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 8,
+              "B": 8
+            },
+            {
+              "A": 12,
+              "B": 12
+            }
+          ],
+          "ratio": "9/4",
+          "suffix_b_a_multiplicity": [
+            [
+              16,
+              36,
+              4
+            ]
+          ],
+          "t": 2,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 576,
+          "F_b": 256,
+          "a_parents": 144,
+          "a_parents_with_action_2": 0,
+          "common": 64,
+          "gain": 0,
+          "matched_difference": 320,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              4,
+              [],
+              64
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 16,
+              "B": 16
+            },
+            {
+              "A": 24,
+              "B": 24
+            }
+          ],
+          "ratio": "9/4",
+          "suffix_b_a_multiplicity": [
+            [
+              64,
+              144,
+              4
+            ]
+          ],
+          "t": 3,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 2304,
+          "F_b": 1024,
+          "a_parents": 576,
+          "a_parents_with_action_2": 0,
+          "common": 256,
+          "gain": 0,
+          "matched_difference": 1280,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              4,
+              [],
+              256
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 32,
+              "B": 32
+            },
+            {
+              "A": 48,
+              "B": 48
+            }
+          ],
+          "ratio": "9/4",
+          "suffix_b_a_multiplicity": [
+            [
+              256,
+              576,
+              4
+            ]
+          ],
+          "t": 4,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        }
+      ],
+      "stable": 0,
+      "strong": false,
+      "weak": false
+    },
+    "free": {
+      "every_common": true,
+      "first": 0,
+      "profile": [
+        {
+          "F_a": 4,
+          "F_b": 4,
+          "a_parents": 1,
+          "a_parents_with_action_2": 0,
+          "common": 1,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [],
+          "personal_b_a": [
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            },
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            }
+          ],
+          "ratio": "1",
+          "suffix_b_a_multiplicity": [
+            [
+              1,
+              1,
+              4
+            ]
+          ],
+          "t": 0,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 36,
+          "F_b": 16,
+          "a_parents": 4,
+          "a_parents_with_action_2": 4,
+          "common": 4,
+          "gain": 4,
+          "matched_difference": 20,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              9,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              4
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 4,
+              "B": 4
+            },
+            {
+              "A": 6,
+              "B": 6
+            }
+          ],
+          "ratio": "9/4",
+          "suffix_b_a_multiplicity": [
+            [
+              4,
+              9,
+              4
+            ]
+          ],
+          "t": 1,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 324,
+          "F_b": 64,
+          "a_parents": 36,
+          "a_parents_with_action_2": 36,
+          "common": 16,
+          "gain": 16,
+          "matched_difference": 260,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              9,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              16
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 8,
+              "B": 8
+            },
+            {
+              "A": 18,
+              "B": 18
+            }
+          ],
+          "ratio": "81/16",
+          "suffix_b_a_multiplicity": [
+            [
+              16,
+              81,
+              4
+            ]
+          ],
+          "t": 2,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 2916,
+          "F_b": 256,
+          "a_parents": 324,
+          "a_parents_with_action_2": 324,
+          "common": 64,
+          "gain": 64,
+          "matched_difference": 2660,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              9,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              64
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 16,
+              "B": 16
+            },
+            {
+              "A": 54,
+              "B": 54
+            }
+          ],
+          "ratio": "729/64",
+          "suffix_b_a_multiplicity": [
+            [
+              64,
+              729,
+              4
+            ]
+          ],
+          "t": 3,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 26244,
+          "F_b": 1024,
+          "a_parents": 2916,
+          "a_parents_with_action_2": 2916,
+          "common": 256,
+          "gain": 256,
+          "matched_difference": 25220,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              9,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              256
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 32,
+              "B": 32
+            },
+            {
+              "A": 162,
+              "B": 162
+            }
+          ],
+          "ratio": "6561/256",
+          "suffix_b_a_multiplicity": [
+            [
+              256,
+              6561,
+              4
+            ]
+          ],
+          "t": 4,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        }
+      ],
+      "stable": 0,
+      "strong": true,
+      "weak": true
+    },
+    "late": {
+      "every_common": true,
+      "first": 0,
+      "profile": [
+        {
+          "F_a": 4,
+          "F_b": 4,
+          "a_parents": 1,
+          "a_parents_with_action_2": 0,
+          "common": 1,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [],
+          "personal_b_a": [
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            },
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            }
+          ],
+          "ratio": "1",
+          "suffix_b_a_multiplicity": [
+            [
+              1,
+              1,
+              4
+            ]
+          ],
+          "t": 0,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 36,
+          "F_b": 16,
+          "a_parents": 4,
+          "a_parents_with_action_2": 4,
+          "common": 4,
+          "gain": 4,
+          "matched_difference": 20,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              9,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              4
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 4,
+              "B": 4
+            },
+            {
+              "A": 6,
+              "B": 6
+            }
+          ],
+          "ratio": "9/4",
+          "suffix_b_a_multiplicity": [
+            [
+              4,
+              9,
+              4
+            ]
+          ],
+          "t": 1,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 972,
+          "F_b": 128,
+          "a_parents": 36,
+          "a_parents_with_action_2": 36,
+          "common": 16,
+          "gain": 16,
+          "matched_difference": 844,
+          "omega_b_a_changes_count": [
+            [
+              8,
+              27,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "D",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              16
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 8,
+              "B": 8,
+              "D": 2
+            },
+            {
+              "A": 18,
+              "B": 18,
+              "D": 3
+            }
+          ],
+          "ratio": "243/32",
+          "suffix_b_a_multiplicity": [
+            [
+              32,
+              243,
+              4
+            ]
+          ],
+          "t": 2,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 26244,
+          "F_b": 1024,
+          "a_parents": 972,
+          "a_parents_with_action_2": 972,
+          "common": 128,
+          "gain": 128,
+          "matched_difference": 25220,
+          "omega_b_a_changes_count": [
+            [
+              8,
+              27,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "D",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              128
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 16,
+              "B": 16,
+              "D": 4
+            },
+            {
+              "A": 54,
+              "B": 54,
+              "D": 9
+            }
+          ],
+          "ratio": "6561/256",
+          "suffix_b_a_multiplicity": [
+            [
+              256,
+              6561,
+              4
+            ]
+          ],
+          "t": 3,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 708588,
+          "F_b": 8192,
+          "a_parents": 26244,
+          "a_parents_with_action_2": 26244,
+          "common": 1024,
+          "gain": 1024,
+          "matched_difference": 700396,
+          "omega_b_a_changes_count": [
+            [
+              8,
+              27,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "D",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              1024
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 32,
+              "B": 32,
+              "D": 8
+            },
+            {
+              "A": 162,
+              "B": 162,
+              "D": 27
+            }
+          ],
+          "ratio": "177147/2048",
+          "suffix_b_a_multiplicity": [
+            [
+              2048,
+              177147,
+              4
+            ]
+          ],
+          "t": 4,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        }
+      ],
+      "stable": 0,
+      "strong": true,
+      "weak": true
+    },
+    "mixed": {
+      "every_common": true,
+      "first": 0,
+      "profile": [
+        {
+          "F_a": 4,
+          "F_b": 4,
+          "a_parents": 1,
+          "a_parents_with_action_2": 0,
+          "common": 1,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [],
+          "personal_b_a": [
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            },
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            }
+          ],
+          "ratio": "1",
+          "suffix_b_a_multiplicity": [
+            [
+              1,
+              1,
+              4
+            ]
+          ],
+          "t": 0,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 20,
+          "F_b": 16,
+          "a_parents": 4,
+          "a_parents_with_action_2": 4,
+          "common": 4,
+          "gain": 4,
+          "matched_difference": 4,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              5,
+              [
+                [
+                  "A",
+                  [
+                    2,
+                    3,
+                    4
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [],
+                  [
+                    1
+                  ]
+                ]
+              ],
+              4
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 4,
+              "B": 4
+            },
+            {
+              "A": 10,
+              "B": 2
+            }
+          ],
+          "ratio": "5/4",
+          "suffix_b_a_multiplicity": [
+            [
+              4,
+              5,
+              4
+            ]
+          ],
+          "t": 1,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 100,
+          "F_b": 64,
+          "a_parents": 20,
+          "a_parents_with_action_2": 20,
+          "common": 8,
+          "gain": 8,
+          "matched_difference": 36,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              5,
+              [
+                [
+                  "A",
+                  [
+                    2,
+                    3,
+                    4
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [],
+                  [
+                    1
+                  ]
+                ]
+              ],
+              8
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 8,
+              "B": 8
+            },
+            {
+              "A": 50,
+              "B": 2
+            }
+          ],
+          "ratio": "25/16",
+          "suffix_b_a_multiplicity": [
+            [
+              16,
+              25,
+              4
+            ]
+          ],
+          "t": 2,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 500,
+          "F_b": 256,
+          "a_parents": 100,
+          "a_parents_with_action_2": 100,
+          "common": 16,
+          "gain": 16,
+          "matched_difference": 244,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              5,
+              [
+                [
+                  "A",
+                  [
+                    2,
+                    3,
+                    4
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [],
+                  [
+                    1
+                  ]
+                ]
+              ],
+              16
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 16,
+              "B": 16
+            },
+            {
+              "A": 250,
+              "B": 2
+            }
+          ],
+          "ratio": "125/64",
+          "suffix_b_a_multiplicity": [
+            [
+              64,
+              125,
+              4
+            ]
+          ],
+          "t": 3,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 2500,
+          "F_b": 1024,
+          "a_parents": 500,
+          "a_parents_with_action_2": 500,
+          "common": 32,
+          "gain": 32,
+          "matched_difference": 1476,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              5,
+              [
+                [
+                  "A",
+                  [
+                    2,
+                    3,
+                    4
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [],
+                  [
+                    1
+                  ]
+                ]
+              ],
+              32
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 32,
+              "B": 32
+            },
+            {
+              "A": 1250,
+              "B": 2
+            }
+          ],
+          "ratio": "625/256",
+          "suffix_b_a_multiplicity": [
+            [
+              256,
+              625,
+              4
+            ]
+          ],
+          "t": 4,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        }
+      ],
+      "stable": 0,
+      "strong": true,
+      "weak": true
+    },
+    "no_transfer": {
+      "every_common": false,
+      "first": 0,
+      "profile": [
+        {
+          "F_a": 4,
+          "F_b": 4,
+          "a_parents": 1,
+          "a_parents_with_action_2": 0,
+          "common": 1,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [],
+          "personal_b_a": [
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            },
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            }
+          ],
+          "ratio": "1",
+          "suffix_b_a_multiplicity": [
+            [
+              1,
+              1,
+              4
+            ]
+          ],
+          "t": 0,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 24,
+          "F_b": 16,
+          "a_parents": 4,
+          "a_parents_with_action_2": 4,
+          "common": 4,
+          "gain": 4,
+          "matched_difference": 8,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              6,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              4
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 4,
+              "B": 4
+            },
+            {
+              "A": 6,
+              "B": 4
+            }
+          ],
+          "ratio": "3/2",
+          "suffix_b_a_multiplicity": [
+            [
+              4,
+              6,
+              4
+            ]
+          ],
+          "t": 1,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 192,
+          "F_b": 128,
+          "a_parents": 24,
+          "a_parents_with_action_2": 0,
+          "common": 16,
+          "gain": 0,
+          "matched_difference": 64,
+          "omega_b_a_changes_count": [
+            [
+              8,
+              8,
+              [],
+              16
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 8,
+              "B": 8,
+              "D": 2
+            },
+            {
+              "A": 12,
+              "B": 8,
+              "D": 2
+            }
+          ],
+          "ratio": "3/2",
+          "suffix_b_a_multiplicity": [
+            [
+              32,
+              48,
+              4
+            ]
+          ],
+          "t": 2,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 1536,
+          "F_b": 1024,
+          "a_parents": 192,
+          "a_parents_with_action_2": 0,
+          "common": 128,
+          "gain": 0,
+          "matched_difference": 512,
+          "omega_b_a_changes_count": [
+            [
+              8,
+              8,
+              [],
+              128
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 16,
+              "B": 16,
+              "D": 4
+            },
+            {
+              "A": 24,
+              "B": 16,
+              "D": 4
+            }
+          ],
+          "ratio": "3/2",
+          "suffix_b_a_multiplicity": [
+            [
+              256,
+              384,
+              4
+            ]
+          ],
+          "t": 3,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 12288,
+          "F_b": 8192,
+          "a_parents": 1536,
+          "a_parents_with_action_2": 0,
+          "common": 1024,
+          "gain": 0,
+          "matched_difference": 4096,
+          "omega_b_a_changes_count": [
+            [
+              8,
+              8,
+              [],
+              1024
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 32,
+              "B": 32,
+              "D": 8
+            },
+            {
+              "A": 48,
+              "B": 32,
+              "D": 8
+            }
+          ],
+          "ratio": "3/2",
+          "suffix_b_a_multiplicity": [
+            [
+              2048,
+              3072,
+              4
+            ]
+          ],
+          "t": 4,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        }
+      ],
+      "stable": 0,
+      "strong": false,
+      "weak": false
+    },
+    "paid": {
+      "every_common": true,
+      "first": 2,
+      "profile": [
+        {
+          "F_a": 1,
+          "F_b": 4,
+          "a_parents": 1,
+          "a_parents_with_action_2": 0,
+          "common": 1,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [],
+          "personal_b_a": [
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            },
+            {
+              "A": 1,
+              "B": 1,
+              "k": 1
+            }
+          ],
+          "ratio": "1/4",
+          "suffix_b_a_multiplicity": [
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "t": 0,
+          "unmatched_b_a": [
+            3,
+            0
+          ]
+        },
+        {
+          "F_a": 9,
+          "F_b": 16,
+          "a_parents": 1,
+          "a_parents_with_action_2": 1,
+          "common": 1,
+          "gain": 1,
+          "matched_difference": 5,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              9,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              1
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 4,
+              "B": 4
+            },
+            {
+              "A": 3,
+              "B": 3
+            }
+          ],
+          "ratio": "9/16",
+          "suffix_b_a_multiplicity": [
+            [
+              4,
+              9,
+              1
+            ]
+          ],
+          "t": 1,
+          "unmatched_b_a": [
+            12,
+            0
+          ]
+        },
+        {
+          "F_a": 81,
+          "F_b": 64,
+          "a_parents": 9,
+          "a_parents_with_action_2": 9,
+          "common": 4,
+          "gain": 4,
+          "matched_difference": 65,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              9,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              4
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 8,
+              "B": 8
+            },
+            {
+              "A": 9,
+              "B": 9
+            }
+          ],
+          "ratio": "81/64",
+          "suffix_b_a_multiplicity": [
+            [
+              16,
+              81,
+              1
+            ]
+          ],
+          "t": 2,
+          "unmatched_b_a": [
+            48,
+            0
+          ]
+        },
+        {
+          "F_a": 729,
+          "F_b": 256,
+          "a_parents": 81,
+          "a_parents_with_action_2": 81,
+          "common": 16,
+          "gain": 16,
+          "matched_difference": 665,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              9,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              16
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 16,
+              "B": 16
+            },
+            {
+              "A": 27,
+              "B": 27
+            }
+          ],
+          "ratio": "729/256",
+          "suffix_b_a_multiplicity": [
+            [
+              64,
+              729,
+              1
+            ]
+          ],
+          "t": 3,
+          "unmatched_b_a": [
+            192,
+            0
+          ]
+        },
+        {
+          "F_a": 6561,
+          "F_b": 1024,
+          "a_parents": 729,
+          "a_parents_with_action_2": 729,
+          "common": 64,
+          "gain": 64,
+          "matched_difference": 6305,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              9,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              64
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 32,
+              "B": 32
+            },
+            {
+              "A": 81,
+              "B": 81
+            }
+          ],
+          "ratio": "6561/1024",
+          "suffix_b_a_multiplicity": [
+            [
+              256,
+              6561,
+              1
+            ]
+          ],
+          "t": 4,
+          "unmatched_b_a": [
+            768,
+            0
+          ]
+        }
+      ],
+      "stable": 2,
+      "strong": true,
+      "weak": true
+    },
+    "present": {
+      "every_common": true,
+      "first": 0,
+      "profile": [
+        {
+          "F_a": 4,
+          "F_b": 4,
+          "a_parents": 1,
+          "a_parents_with_action_2": 0,
+          "common": 1,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [],
+          "personal_b_a": [
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            },
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            }
+          ],
+          "ratio": "1",
+          "suffix_b_a_multiplicity": [
+            [
+              1,
+              1,
+              4
+            ]
+          ],
+          "t": 0,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 72,
+          "F_b": 32,
+          "a_parents": 4,
+          "a_parents_with_action_2": 4,
+          "common": 4,
+          "gain": 4,
+          "matched_difference": 40,
+          "omega_b_a_changes_count": [
+            [
+              8,
+              18,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              4
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 4,
+              "B": 4,
+              "k": 2
+            },
+            {
+              "A": 6,
+              "B": 6,
+              "k": 2
+            }
+          ],
+          "ratio": "9/4",
+          "suffix_b_a_multiplicity": [
+            [
+              8,
+              18,
+              4
+            ]
+          ],
+          "t": 1,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 1296,
+          "F_b": 256,
+          "a_parents": 72,
+          "a_parents_with_action_2": 72,
+          "common": 32,
+          "gain": 32,
+          "matched_difference": 1040,
+          "omega_b_a_changes_count": [
+            [
+              8,
+              18,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              32
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 8,
+              "B": 8,
+              "k": 4
+            },
+            {
+              "A": 18,
+              "B": 18,
+              "k": 4
+            }
+          ],
+          "ratio": "81/16",
+          "suffix_b_a_multiplicity": [
+            [
+              64,
+              324,
+              4
+            ]
+          ],
+          "t": 2,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 23328,
+          "F_b": 2048,
+          "a_parents": 1296,
+          "a_parents_with_action_2": 1296,
+          "common": 256,
+          "gain": 256,
+          "matched_difference": 21280,
+          "omega_b_a_changes_count": [
+            [
+              8,
+              18,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              256
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 16,
+              "B": 16,
+              "k": 8
+            },
+            {
+              "A": 54,
+              "B": 54,
+              "k": 8
+            }
+          ],
+          "ratio": "729/64",
+          "suffix_b_a_multiplicity": [
+            [
+              512,
+              5832,
+              4
+            ]
+          ],
+          "t": 3,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 419904,
+          "F_b": 16384,
+          "a_parents": 23328,
+          "a_parents_with_action_2": 23328,
+          "common": 2048,
+          "gain": 2048,
+          "matched_difference": 403520,
+          "omega_b_a_changes_count": [
+            [
+              8,
+              18,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              2048
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 32,
+              "B": 32,
+              "k": 16
+            },
+            {
+              "A": 162,
+              "B": 162,
+              "k": 16
+            }
+          ],
+          "ratio": "6561/256",
+          "suffix_b_a_multiplicity": [
+            [
+              4096,
+              104976,
+              4
+            ]
+          ],
+          "t": 4,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        }
+      ],
+      "stable": 0,
+      "strong": true,
+      "weak": true
+    },
+    "rediscovery": {
+      "every_common": false,
+      "first": 0,
+      "profile": [
+        {
+          "F_a": 4,
+          "F_b": 4,
+          "a_parents": 1,
+          "a_parents_with_action_2": 0,
+          "common": 1,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [],
+          "personal_b_a": [
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            },
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            }
+          ],
+          "ratio": "1",
+          "suffix_b_a_multiplicity": [
+            [
+              1,
+              1,
+              4
+            ]
+          ],
+          "t": 0,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 36,
+          "F_b": 16,
+          "a_parents": 4,
+          "a_parents_with_action_2": 4,
+          "common": 4,
+          "gain": 4,
+          "matched_difference": 20,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              9,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              4
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 4,
+              "B": 4
+            },
+            {
+              "A": 6,
+              "B": 6
+            }
+          ],
+          "ratio": "9/4",
+          "suffix_b_a_multiplicity": [
+            [
+              4,
+              9,
+              4
+            ]
+          ],
+          "t": 1,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 324,
+          "F_b": 64,
+          "a_parents": 36,
+          "a_parents_with_action_2": 36,
+          "common": 16,
+          "gain": 16,
+          "matched_difference": 260,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              9,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              16
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 8,
+              "B": 8
+            },
+            {
+              "A": 18,
+              "B": 18
+            }
+          ],
+          "ratio": "81/16",
+          "suffix_b_a_multiplicity": [
+            [
+              16,
+              81,
+              4
+            ]
+          ],
+          "t": 2,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 2916,
+          "F_b": 576,
+          "a_parents": 324,
+          "a_parents_with_action_2": 324,
+          "common": 64,
+          "gain": 0,
+          "matched_difference": 2340,
+          "omega_b_a_changes_count": [
+            [
+              9,
+              9,
+              [],
+              64
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 24,
+              "B": 24
+            },
+            {
+              "A": 54,
+              "B": 54
+            }
+          ],
+          "ratio": "81/16",
+          "suffix_b_a_multiplicity": [
+            [
+              144,
+              729,
+              4
+            ]
+          ],
+          "t": 3,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 26244,
+          "F_b": 5184,
+          "a_parents": 2916,
+          "a_parents_with_action_2": 2916,
+          "common": 576,
+          "gain": 0,
+          "matched_difference": 21060,
+          "omega_b_a_changes_count": [
+            [
+              9,
+              9,
+              [],
+              576
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 72,
+              "B": 72
+            },
+            {
+              "A": 162,
+              "B": 162
+            }
+          ],
+          "ratio": "81/16",
+          "suffix_b_a_multiplicity": [
+            [
+              1296,
+              6561,
+              4
+            ]
+          ],
+          "t": 4,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        }
+      ],
+      "stable": 0,
+      "strong": false,
+      "weak": false
+    },
+    "relay": {
+      "every_common": false,
+      "first": 0,
+      "profile": [
+        {
+          "F_a": 4,
+          "F_b": 4,
+          "a_parents": 1,
+          "a_parents_with_action_2": 0,
+          "common": 1,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [],
+          "personal_b_a": [
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            },
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            }
+          ],
+          "ratio": "1",
+          "suffix_b_a_multiplicity": [
+            [
+              1,
+              1,
+              4
+            ]
+          ],
+          "t": 0,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 24,
+          "F_b": 16,
+          "a_parents": 4,
+          "a_parents_with_action_2": 4,
+          "common": 4,
+          "gain": 4,
+          "matched_difference": 8,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              6,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              4
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 4,
+              "B": 4
+            },
+            {
+              "A": 6,
+              "B": 4
+            }
+          ],
+          "ratio": "3/2",
+          "suffix_b_a_multiplicity": [
+            [
+              4,
+              6,
+              4
+            ]
+          ],
+          "t": 1,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 224,
+          "F_b": 128,
+          "a_parents": 24,
+          "a_parents_with_action_2": 8,
+          "common": 16,
+          "gain": 8,
+          "matched_difference": 96,
+          "omega_b_a_changes_count": [
+            [
+              8,
+              8,
+              [],
+              8
+            ],
+            [
+              8,
+              12,
+              [
+                [
+                  "D",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              8
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 8,
+              "B": 8,
+              "D": 2
+            },
+            {
+              "A": 12,
+              "B": 8,
+              "D": 3
+            }
+          ],
+          "ratio": "7/4",
+          "suffix_b_a_multiplicity": [
+            [
+              32,
+              56,
+              4
+            ]
+          ],
+          "t": 2,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 2176,
+          "F_b": 1024,
+          "a_parents": 224,
+          "a_parents_with_action_2": 96,
+          "common": 128,
+          "gain": 64,
+          "matched_difference": 1152,
+          "omega_b_a_changes_count": [
+            [
+              8,
+              8,
+              [],
+              64
+            ],
+            [
+              8,
+              12,
+              [
+                [
+                  "D",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              64
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 16,
+              "B": 16,
+              "D": 4
+            },
+            {
+              "A": 24,
+              "B": 16,
+              "D": 9
+            }
+          ],
+          "ratio": "17/8",
+          "suffix_b_a_multiplicity": [
+            [
+              256,
+              544,
+              4
+            ]
+          ],
+          "t": 3,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 22016,
+          "F_b": 8192,
+          "a_parents": 2176,
+          "a_parents_with_action_2": 1152,
+          "common": 1024,
+          "gain": 512,
+          "matched_difference": 13824,
+          "omega_b_a_changes_count": [
+            [
+              8,
+              8,
+              [],
+              512
+            ],
+            [
+              8,
+              12,
+              [
+                [
+                  "D",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              512
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 32,
+              "B": 32,
+              "D": 8
+            },
+            {
+              "A": 48,
+              "B": 32,
+              "D": 27
+            }
+          ],
+          "ratio": "43/16",
+          "suffix_b_a_multiplicity": [
+            [
+              2048,
+              5504,
+              4
+            ]
+          ],
+          "t": 4,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        }
+      ],
+      "stable": 0,
+      "strong": true,
+      "weak": true
+    },
+    "replace": {
+      "every_common": true,
+      "first": 0,
+      "profile": [
+        {
+          "F_a": 4,
+          "F_b": 4,
+          "a_parents": 1,
+          "a_parents_with_action_2": 0,
+          "common": 1,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [],
+          "personal_b_a": [
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            },
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            }
+          ],
+          "ratio": "1",
+          "suffix_b_a_multiplicity": [
+            [
+              1,
+              1,
+              4
+            ]
+          ],
+          "t": 0,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 16,
+          "F_b": 16,
+          "a_parents": 4,
+          "a_parents_with_action_2": 4,
+          "common": 4,
+          "gain": 4,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              4,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  [
+                    1
+                  ]
+                ]
+              ],
+              4
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 4,
+              "B": 4
+            },
+            {
+              "A": 4,
+              "B": 4
+            }
+          ],
+          "ratio": "1",
+          "suffix_b_a_multiplicity": [
+            [
+              4,
+              4,
+              4
+            ]
+          ],
+          "t": 1,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 64,
+          "F_b": 64,
+          "a_parents": 16,
+          "a_parents_with_action_2": 16,
+          "common": 8,
+          "gain": 8,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              4,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  [
+                    1
+                  ]
+                ]
+              ],
+              8
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 8,
+              "B": 8
+            },
+            {
+              "A": 8,
+              "B": 8
+            }
+          ],
+          "ratio": "1",
+          "suffix_b_a_multiplicity": [
+            [
+              16,
+              16,
+              4
+            ]
+          ],
+          "t": 2,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 256,
+          "F_b": 256,
+          "a_parents": 64,
+          "a_parents_with_action_2": 64,
+          "common": 16,
+          "gain": 16,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              4,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  [
+                    1
+                  ]
+                ]
+              ],
+              16
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 16,
+              "B": 16
+            },
+            {
+              "A": 16,
+              "B": 16
+            }
+          ],
+          "ratio": "1",
+          "suffix_b_a_multiplicity": [
+            [
+              64,
+              64,
+              4
+            ]
+          ],
+          "t": 3,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 1024,
+          "F_b": 1024,
+          "a_parents": 256,
+          "a_parents_with_action_2": 256,
+          "common": 32,
+          "gain": 32,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              4,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  [
+                    1
+                  ]
+                ]
+              ],
+              32
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 32,
+              "B": 32
+            },
+            {
+              "A": 32,
+              "B": 32
+            }
+          ],
+          "ratio": "1",
+          "suffix_b_a_multiplicity": [
+            [
+              256,
+              256,
+              4
+            ]
+          ],
+          "t": 4,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        }
+      ],
+      "stable": 0,
+      "strong": true,
+      "weak": true
+    },
+    "reset": {
+      "every_common": false,
+      "first": null,
+      "profile": [
+        {
+          "F_a": 1,
+          "F_b": 4,
+          "a_parents": 1,
+          "a_parents_with_action_2": 0,
+          "common": 1,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [],
+          "personal_b_a": [
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            },
+            {
+              "A": 1,
+              "B": 1,
+              "k": 1
+            }
+          ],
+          "ratio": "1/4",
+          "suffix_b_a_multiplicity": [
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "t": 0,
+          "unmatched_b_a": [
+            3,
+            0
+          ]
+        },
+        {
+          "F_a": 4,
+          "F_b": 16,
+          "a_parents": 1,
+          "a_parents_with_action_2": 0,
+          "common": 1,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              4,
+              [],
+              1
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 4,
+              "B": 4
+            },
+            {
+              "A": 2,
+              "B": 2
+            }
+          ],
+          "ratio": "1/4",
+          "suffix_b_a_multiplicity": [
+            [
+              4,
+              4,
+              1
+            ]
+          ],
+          "t": 1,
+          "unmatched_b_a": [
+            12,
+            0
+          ]
+        },
+        {
+          "F_a": 16,
+          "F_b": 64,
+          "a_parents": 4,
+          "a_parents_with_action_2": 0,
+          "common": 4,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              4,
+              [],
+              4
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 8,
+              "B": 8
+            },
+            {
+              "A": 4,
+              "B": 4
+            }
+          ],
+          "ratio": "1/4",
+          "suffix_b_a_multiplicity": [
+            [
+              16,
+              16,
+              1
+            ]
+          ],
+          "t": 2,
+          "unmatched_b_a": [
+            48,
+            0
+          ]
+        },
+        {
+          "F_a": 64,
+          "F_b": 256,
+          "a_parents": 16,
+          "a_parents_with_action_2": 0,
+          "common": 16,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              4,
+              [],
+              16
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 16,
+              "B": 16
+            },
+            {
+              "A": 8,
+              "B": 8
+            }
+          ],
+          "ratio": "1/4",
+          "suffix_b_a_multiplicity": [
+            [
+              64,
+              64,
+              1
+            ]
+          ],
+          "t": 3,
+          "unmatched_b_a": [
+            192,
+            0
+          ]
+        },
+        {
+          "F_a": 256,
+          "F_b": 1024,
+          "a_parents": 64,
+          "a_parents_with_action_2": 0,
+          "common": 64,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              4,
+              [],
+              64
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 32,
+              "B": 32
+            },
+            {
+              "A": 16,
+              "B": 16
+            }
+          ],
+          "ratio": "1/4",
+          "suffix_b_a_multiplicity": [
+            [
+              256,
+              256,
+              1
+            ]
+          ],
+          "t": 4,
+          "unmatched_b_a": [
+            768,
+            0
+          ]
+        }
+      ],
+      "stable": null,
+      "strong": false,
+      "weak": false
+    },
+    "stock": {
+      "every_common": true,
+      "first": 0,
+      "profile": [
+        {
+          "F_a": 4,
+          "F_b": 4,
+          "a_parents": 1,
+          "a_parents_with_action_2": 0,
+          "common": 1,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [],
+          "personal_b_a": [
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            },
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            }
+          ],
+          "ratio": "1",
+          "suffix_b_a_multiplicity": [
+            [
+              1,
+              1,
+              4
+            ]
+          ],
+          "t": 0,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 32,
+          "F_b": 16,
+          "a_parents": 4,
+          "a_parents_with_action_2": 4,
+          "common": 4,
+          "gain": 4,
+          "matched_difference": 16,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              8,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              4
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 4,
+              "B": 4
+            },
+            {
+              "A": 6,
+              "B": 6
+            }
+          ],
+          "ratio": "2",
+          "suffix_b_a_multiplicity": [
+            [
+              4,
+              8,
+              4
+            ]
+          ],
+          "t": 1,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 192,
+          "F_b": 64,
+          "a_parents": 32,
+          "a_parents_with_action_2": 16,
+          "common": 16,
+          "gain": 16,
+          "matched_difference": 128,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              8,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              16
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 8,
+              "B": 8
+            },
+            {
+              "A": 16,
+              "B": 16
+            }
+          ],
+          "ratio": "3",
+          "suffix_b_a_multiplicity": [
+            [
+              16,
+              48,
+              4
+            ]
+          ],
+          "t": 2,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 1024,
+          "F_b": 256,
+          "a_parents": 192,
+          "a_parents_with_action_2": 64,
+          "common": 64,
+          "gain": 64,
+          "matched_difference": 768,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              8,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              64
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 16,
+              "B": 16
+            },
+            {
+              "A": 40,
+              "B": 40
+            }
+          ],
+          "ratio": "4",
+          "suffix_b_a_multiplicity": [
+            [
+              64,
+              256,
+              4
+            ]
+          ],
+          "t": 3,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 5120,
+          "F_b": 1024,
+          "a_parents": 1024,
+          "a_parents_with_action_2": 256,
+          "common": 256,
+          "gain": 256,
+          "matched_difference": 4096,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              8,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              256
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 32,
+              "B": 32
+            },
+            {
+              "A": 96,
+              "B": 96
+            }
+          ],
+          "ratio": "5",
+          "suffix_b_a_multiplicity": [
+            [
+              256,
+              1280,
+              4
+            ]
+          ],
+          "t": 4,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        }
+      ],
+      "stable": 0,
+      "strong": true,
+      "weak": true
+    },
+    "window": {
+      "every_common": false,
+      "first": 0,
+      "profile": [
+        {
+          "F_a": 4,
+          "F_b": 4,
+          "a_parents": 1,
+          "a_parents_with_action_2": 0,
+          "common": 1,
+          "gain": 0,
+          "matched_difference": 0,
+          "omega_b_a_changes_count": [],
+          "personal_b_a": [
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            },
+            {
+              "A": 2,
+              "B": 2,
+              "k": 1
+            }
+          ],
+          "ratio": "1",
+          "suffix_b_a_multiplicity": [
+            [
+              1,
+              1,
+              4
+            ]
+          ],
+          "t": 0,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 26,
+          "F_b": 16,
+          "a_parents": 4,
+          "a_parents_with_action_2": 2,
+          "common": 4,
+          "gain": 2,
+          "matched_difference": 10,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              4,
+              [],
+              2
+            ],
+            [
+              4,
+              9,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              2
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 4,
+              "B": 4
+            },
+            {
+              "A": 5,
+              "B": 6
+            }
+          ],
+          "ratio": "13/8",
+          "suffix_b_a_multiplicity": [
+            [
+              4,
+              4,
+              2
+            ],
+            [
+              4,
+              9,
+              2
+            ]
+          ],
+          "t": 1,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 194,
+          "F_b": 64,
+          "a_parents": 26,
+          "a_parents_with_action_2": 18,
+          "common": 16,
+          "gain": 8,
+          "matched_difference": 130,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              4,
+              [],
+              8
+            ],
+            [
+              4,
+              9,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              8
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 8,
+              "B": 8
+            },
+            {
+              "A": 13,
+              "B": 18
+            }
+          ],
+          "ratio": "97/32",
+          "suffix_b_a_multiplicity": [
+            [
+              16,
+              16,
+              2
+            ],
+            [
+              16,
+              81,
+              2
+            ]
+          ],
+          "t": 2,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 936,
+          "F_b": 256,
+          "a_parents": 194,
+          "a_parents_with_action_2": 32,
+          "common": 64,
+          "gain": 32,
+          "matched_difference": 680,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              4,
+              [],
+              32
+            ],
+            [
+              4,
+              9,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              32
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 16,
+              "B": 16
+            },
+            {
+              "A": 30,
+              "B": 44
+            }
+          ],
+          "ratio": "117/32",
+          "suffix_b_a_multiplicity": [
+            [
+              64,
+              144,
+              2
+            ],
+            [
+              64,
+              324,
+              2
+            ]
+          ],
+          "t": 3,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        },
+        {
+          "F_a": 5184,
+          "F_b": 1024,
+          "a_parents": 936,
+          "a_parents_with_action_2": 288,
+          "common": 256,
+          "gain": 128,
+          "matched_difference": 4160,
+          "omega_b_a_changes_count": [
+            [
+              4,
+              4,
+              [],
+              128
+            ],
+            [
+              4,
+              9,
+              [
+                [
+                  "A",
+                  [
+                    2
+                  ],
+                  []
+                ],
+                [
+                  "B",
+                  [
+                    2
+                  ],
+                  []
+                ]
+              ],
+              128
+            ]
+          ],
+          "personal_b_a": [
+            {
+              "A": 32,
+              "B": 32
+            },
+            {
+              "A": 72,
+              "B": 112
+            }
+          ],
+          "ratio": "81/16",
+          "suffix_b_a_multiplicity": [
+            [
+              256,
+              1296,
+              4
+            ]
+          ],
+          "t": 4,
+          "unmatched_b_a": [
+            0,
+            0
+          ]
+        }
+      ],
+      "stable": 0,
+      "strong": false,
+      "weak": true
+    }
+  }
+}

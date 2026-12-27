@@ -1,0 +1,308 @@
+{
+  "actual_change": [
+    "observe",
+    "talk"
+  ],
+  "by1": {
+    "commit": [
+      "done"
+    ],
+    "reversible": [
+      "trial"
+    ],
+    "wait": [
+      "start"
+    ]
+  },
+  "by2": {
+    "commit": [
+      "done"
+    ],
+    "reversible": [
+      "done",
+      "start"
+    ],
+    "wait": [
+      "done",
+      "trial"
+    ]
+  },
+  "capacity_checks": 256,
+  "deadlines": {
+    "1": [
+      "now"
+    ],
+    "2": [
+      "now",
+      "resume"
+    ]
+  },
+  "forecast": {
+    "before": {
+      "certain": [
+        "observe",
+        "radio"
+      ],
+      "possible": [
+        "observe",
+        "radio",
+        "relay",
+        "talk"
+      ]
+    },
+    "no_reply": {
+      "certain": [
+        "observe",
+        "radio"
+      ],
+      "possible": [
+        "observe",
+        "radio",
+        "relay",
+        "talk"
+      ]
+    },
+    "signal": {
+      "certain": [
+        "observe",
+        "radio",
+        "talk"
+      ],
+      "possible": [
+        "observe",
+        "radio",
+        "talk"
+      ]
+    }
+  },
+  "modes": {
+    "auto": {
+      "C": [
+        "OO",
+        "OR",
+        "RO",
+        "RR"
+      ],
+      "failures": [
+        0,
+        0
+      ],
+      "guaranteed": [
+        "OO",
+        "OR",
+        "RO",
+        "RR"
+      ],
+      "personal": [
+        4,
+        4,
+        4
+      ],
+      "safe": 64
+    },
+    "backup": {
+      "C": [
+        "OO",
+        "OR",
+        "RO",
+        "RR"
+      ],
+      "failures": [
+        0,
+        0
+      ],
+      "guaranteed": [
+        "OO",
+        "OR",
+        "RO",
+        "RR"
+      ],
+      "personal": [
+        4,
+        4,
+        4
+      ],
+      "safe": 64
+    },
+    "cause": {
+      "C": [
+        "OO",
+        "OR",
+        "RO",
+        "RR"
+      ],
+      "failures": [
+        0,
+        0
+      ],
+      "guaranteed": [
+        "OO",
+        "OR",
+        "RO",
+        "RR"
+      ],
+      "personal": [
+        9,
+        4,
+        4
+      ],
+      "safe": 144
+    },
+    "interrupt": {
+      "C": [
+        "OO",
+        "OR",
+        "RO",
+        "RR"
+      ],
+      "failures": [
+        2,
+        16
+      ],
+      "guaranteed": [
+        "OO"
+      ],
+      "personal": [
+        4,
+        4,
+        4
+      ],
+      "safe": 64
+    },
+    "loss": {
+      "C": [
+        "OO",
+        "OR",
+        "RO",
+        "RR"
+      ],
+      "failures": [
+        0,
+        0
+      ],
+      "guaranteed": [
+        "OO",
+        "OR",
+        "RO",
+        "RR"
+      ],
+      "personal": [
+        0,
+        4,
+        4
+      ],
+      "safe": 16
+    },
+    "once": {
+      "C": [
+        "OO",
+        "OR",
+        "RO",
+        "RR"
+      ],
+      "failures": [
+        0,
+        32
+      ],
+      "guaranteed": [],
+      "personal": [
+        4,
+        4,
+        4
+      ],
+      "safe": 64
+    },
+    "parallel": {
+      "C": [
+        "OO",
+        "OR",
+        "RO",
+        "RR"
+      ],
+      "failures": [
+        0,
+        0
+      ],
+      "guaranteed": [
+        "OO",
+        "OR",
+        "RO",
+        "RR"
+      ],
+      "personal": [
+        4,
+        4,
+        4
+      ],
+      "safe": 64
+    },
+    "setup": {
+      "C": [
+        "OO",
+        "OR"
+      ],
+      "failures": [
+        0,
+        0
+      ],
+      "guaranteed": [
+        "OO",
+        "OR"
+      ],
+      "personal": [
+        4,
+        4,
+        2
+      ],
+      "safe": 32
+    },
+    "shared": {
+      "C": [
+        "OO"
+      ],
+      "failures": [
+        0,
+        0
+      ],
+      "guaranteed": [
+        "OO"
+      ],
+      "personal": [
+        4,
+        4,
+        1
+      ],
+      "safe": 16
+    },
+    "wait": {
+      "C": [
+        "OO",
+        "OR",
+        "RO",
+        "RR"
+      ],
+      "failures": [
+        4,
+        32
+      ],
+      "guaranteed": [],
+      "personal": [
+        4,
+        4,
+        4
+      ],
+      "safe": 64
+    }
+  },
+  "negotiation": {
+    "keep": [
+      "observe",
+      "radio",
+      "talk"
+    ],
+    "loss": [
+      "observe",
+      "radio"
+    ]
+  }
+}

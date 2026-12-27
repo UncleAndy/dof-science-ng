@@ -1,0 +1,99 @@
+{
+  "counts": {
+    "equal_different": 17358,
+    "more_lost_guarantee": 6345,
+    "more_with_loss": 22515,
+    "pairs": 70225,
+    "strict": 3786,
+    "strict_no_new_guarantee": 498
+  },
+  "diagonal": [
+    3,
+    4
+  ],
+  "early": [
+    [
+      2,
+      1
+    ]
+  ],
+  "edge_control": [
+    15,
+    16
+  ],
+  "example": [
+    [
+      5,
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    ],
+    [
+      6,
+      []
+    ]
+  ],
+  "fixed1": [
+    3,
+    3,
+    6,
+    3
+  ],
+  "fixed2": [
+    3,
+    3,
+    6,
+    3
+  ],
+  "joint1": [
+    4,
+    4,
+    8,
+    4
+  ],
+  "joint2": [
+    9,
+    4,
+    8,
+    4
+  ],
+  "late": [],
+  "plan1": [
+    3,
+    3,
+    6,
+    3
+  ],
+  "plan2": [
+    7,
+    4,
+    8,
+    4
+  ],
+  "refusal": [],
+  "relations": 265,
+  "second1": [
+    4,
+    4,
+    8,
+    4
+  ],
+  "second2": [
+    9,
+    4,
+    8,
+    4
+  ],
+  "transitions": {
+    "both_layers": 41503,
+    "missing_joint_paths": 33158,
+    "same_personal_paths": 33159
+  }
+}

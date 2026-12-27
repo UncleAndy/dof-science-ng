@@ -1,0 +1,106 @@
+{
+  "certified": {
+    "keep": 315
+  },
+  "channels": [
+    [
+      "loss",
+      false,
+      [
+        4,
+        16
+      ],
+      [
+        5,
+        25
+      ]
+    ],
+    [
+      "keep",
+      true,
+      [
+        9,
+        81
+      ],
+      [
+        5,
+        25
+      ]
+    ]
+  ],
+  "controls": {
+    "2": [
+      "keep",
+      true,
+      [
+        4,
+        16
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "4": [
+      "tie",
+      false,
+      [
+        4,
+        16
+      ],
+      [
+        4,
+        16
+      ]
+    ],
+    "5": [
+      "loss",
+      false,
+      [
+        4,
+        16
+      ],
+      [
+        5,
+        25
+      ]
+    ]
+  },
+  "coverage_without_extra": [
+    "tie",
+    false,
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      4
+    ]
+  ],
+  "early_only": [
+    "incomparable",
+    false,
+    [
+      4,
+      8
+    ],
+    [
+      3,
+      9
+    ]
+  ],
+  "keep_menus": 7,
+  "labels": {
+    "incomparable": 50,
+    "keep": 2181,
+    "loss": 70,
+    "tie": 100
+  },
+  "loss_menus": 7,
+  "pooled": [
+    2,
+    4
+  ],
+  "total": 2401
+}

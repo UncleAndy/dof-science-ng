@@ -1,0 +1,170 @@
+{
+  "admissibility": {
+    "explicit_remove": {
+      "admissible": false,
+      "conjuncts": {
+        "guarantee_L": true,
+        "numeric": false,
+        "pareto": true,
+        "threat": true,
+        "uncertainty": true
+      }
+    },
+    "oracle_tautology": {
+      "admissible": true,
+      "assumption": "all five predicates assumed true; not inferred from foresight",
+      "conjuncts": {
+        "guarantee_L": true,
+        "numeric": true,
+        "pareto": true,
+        "threat": true,
+        "uncertainty": true
+      },
+      "derived": false
+    },
+    "time_travel_murder": {
+      "conjuncts": null,
+      "domain_valid": false,
+      "verdict": "undefined"
+    }
+  },
+  "explicit_model": {
+    "cumulative_rehab_3_steps": 210320395776,
+    "cumulative_remove_3_steps": 13824000000,
+    "expansion_without_loss": 17760,
+    "frontier": [
+      "L",
+      "R"
+    ],
+    "horizon": [
+      {
+        "P_safe": 7,
+        "cumulative": 5256,
+        "step": 5256,
+        "t": 1
+      },
+      {
+        "P_safe": 8,
+        "cumulative": 31409856,
+        "step": 5976,
+        "t": 2
+      },
+      {
+        "P_safe": 9,
+        "cumulative": 210320395776,
+        "step": 6696,
+        "t": 3
+      }
+    ],
+    "joint": {
+      "H": 24,
+      "R": 216,
+      "safe": 5040
+    },
+    "loss_under_H": {
+      "A": [
+        4,
+        2
+      ],
+      "B": [
+        3,
+        1
+      ],
+      "C": [
+        5,
+        3
+      ],
+      "D": [
+        4,
+        2
+      ],
+      "E": [
+        3,
+        2
+      ]
+    },
+    "nonseparable_omega_R": 5256,
+    "others_safe_product": 720,
+    "remove_P_others_plus_1": 2400,
+    "restrict_H_total": 5256,
+    "safe_projection_sizes": {
+      "K": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 3,
+        "P": 8
+      },
+      "L": {
+        "A": 5,
+        "B": 4,
+        "C": 6,
+        "D": 5,
+        "E": 4,
+        "P": 0
+      },
+      "R": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 3,
+        "P": 8
+      }
+    },
+    "scale_tests": {
+      "1.2": {
+        "product": 2400,
+        "remove_wins_numerically": false
+      },
+      "1.5": {
+        "product": 4608,
+        "remove_wins_numerically": false
+      },
+      "2": {
+        "product": 23040,
+        "remove_wins_numerically": true
+      },
+      "3": {
+        "product": 174960,
+        "remove_wins_numerically": true
+      }
+    },
+    "separable_control": {
+      "7": 5040,
+      "8": 5760,
+      "9": 6480
+    },
+    "separable_formula_value": 5760,
+    "threshold_ratio_to_safe_product": "73/10",
+    "threshold_tests": {
+      "others x1.5": {
+        "M_L": 4608,
+        "e": "32/5",
+        "numeric_win_direct": false,
+        "separable_e_gt_b": false
+      },
+      "others x2": {
+        "M_L": 23040,
+        "e": "32",
+        "numeric_win_direct": true,
+        "separable_e_gt_b": true
+      },
+      "others x3": {
+        "M_L": 174960,
+        "e": "243",
+        "numeric_win_direct": true,
+        "separable_e_gt_b": true
+      },
+      "others+1": {
+        "M_L": 2400,
+        "e": "10/3",
+        "numeric_win_direct": false,
+        "separable_e_gt_b": false
+      }
+    },
+    "unrestricted_safe": 5256,
+    "unrestricted_total": 5280
+  }
+}
