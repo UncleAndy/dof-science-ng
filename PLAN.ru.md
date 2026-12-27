@@ -35,6 +35,9 @@
 | H23 | [Источники несовместимости действий и структура $C$](H23-incompatibility-sources/README.ru.md) · [Результат](H23-incompatibility-sources/research.ru.md) | H21, H22 |
 | H24 | [Наследие выбора после естественного коллапса](H24-post-collapse-legacy/README.ru.md) · [Результат](H24-post-collapse-legacy/research.ru.md) | H16, H19, H21, H23 |
 | H25 | [Порождение, наследование и распространение возможностей](H25-generation-and-inheritance/README.ru.md) · [Результат](H25-generation-and-inheritance/research.ru.md) | H10, H16, H18, H23, H24 |
+| H26 | [Оракул и полнота прогноза дерева возможностей](H26-oracle/protocol.ru.md) | H1, H20, H23, H25 |
+| H27 | [Временная стоимость прогнозирования](H27-time-cost/protocol.ru.md) | H19, H20, H26 |
+| H28 | [Практический предел допустимости коллапса](H28-collapse-under-uncertainty/protocol.ru.md) | H17, H19, H20, H21, H26, H27 |
 
 ### Проверка H16–H24
 
