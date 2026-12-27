@@ -1,0 +1,2060 @@
+{
+  "bounded_error_lower": "69/100",
+  "by_threshold": {
+    "0": {
+      "fail": 340,
+      "high_but_fail": 220,
+      "pass": 20,
+      "point_only": 8,
+      "straddles": 96
+    },
+    "100": {
+      "fail": 360,
+      "high_but_fail": 0,
+      "pass": 0,
+      "point_only": 0,
+      "straddles": 0
+    },
+    "97": {
+      "fail": 348,
+      "high_but_fail": 132,
+      "pass": 12,
+      "point_only": 12,
+      "straddles": 144
+    },
+    "98": {
+      "fail": 354,
+      "high_but_fail": 66,
+      "pass": 6,
+      "point_only": 12,
+      "straddles": 144
+    },
+    "99": {
+      "fail": 358,
+      "high_but_fail": 22,
+      "pass": 2,
+      "point_only": 8,
+      "straddles": 96
+    }
+  },
+  "cases": [
+    {
+      "D": 0,
+      "common": [
+        "L"
+      ],
+      "common_only": true,
+      "deferred": [],
+      "faulty": false,
+      "h21": false,
+      "policies": 4,
+      "preserving": [],
+      "signal": false,
+      "universal": false,
+      "width": 2,
+      "x": {
+        "L": {
+          "F": 4,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            1,
+            4
+          ],
+          "safe": 4
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    },
+    {
+      "D": 0,
+      "common": [],
+      "common_only": false,
+      "deferred": [],
+      "faulty": true,
+      "h21": false,
+      "policies": 4,
+      "preserving": [],
+      "signal": false,
+      "universal": false,
+      "width": 2,
+      "x": {
+        "L": {
+          "F": 5,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            2,
+            5
+          ],
+          "safe": 4
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    },
+    {
+      "D": 0,
+      "common": [
+        "L"
+      ],
+      "common_only": true,
+      "deferred": [],
+      "faulty": false,
+      "h21": false,
+      "policies": 4,
+      "preserving": [],
+      "signal": false,
+      "universal": false,
+      "width": 3,
+      "x": {
+        "L": {
+          "F": 9,
+          "personal": {
+            "a": 3,
+            "b": 3,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            1,
+            9
+          ],
+          "safe": 9
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    },
+    {
+      "D": 0,
+      "common": [],
+      "common_only": false,
+      "deferred": [],
+      "faulty": true,
+      "h21": false,
+      "policies": 4,
+      "preserving": [],
+      "signal": false,
+      "universal": false,
+      "width": 3,
+      "x": {
+        "L": {
+          "F": 10,
+          "personal": {
+            "a": 3,
+            "b": 3,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 9
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    },
+    {
+      "D": 0,
+      "common": [
+        "L"
+      ],
+      "common_only": true,
+      "deferred": [],
+      "faulty": false,
+      "h21": true,
+      "policies": 4,
+      "preserving": [],
+      "signal": false,
+      "universal": false,
+      "width": 4,
+      "x": {
+        "L": {
+          "F": 16,
+          "personal": {
+            "a": 4,
+            "b": 4,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            1,
+            16
+          ],
+          "safe": 16
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    },
+    {
+      "D": 0,
+      "common": [],
+      "common_only": false,
+      "deferred": [],
+      "faulty": true,
+      "h21": false,
+      "policies": 4,
+      "preserving": [],
+      "signal": false,
+      "universal": false,
+      "width": 4,
+      "x": {
+        "L": {
+          "F": 17,
+          "personal": {
+            "a": 4,
+            "b": 4,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            2,
+            17
+          ],
+          "safe": 16
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    },
+    {
+      "D": 0,
+      "common": [
+        "L"
+      ],
+      "common_only": true,
+      "deferred": [],
+      "faulty": false,
+      "h21": false,
+      "policies": 4,
+      "preserving": [],
+      "signal": true,
+      "universal": false,
+      "width": 2,
+      "x": {
+        "L": {
+          "F": 4,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            1,
+            4
+          ],
+          "safe": 4
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    },
+    {
+      "D": 0,
+      "common": [],
+      "common_only": false,
+      "deferred": [],
+      "faulty": true,
+      "h21": false,
+      "policies": 4,
+      "preserving": [],
+      "signal": true,
+      "universal": false,
+      "width": 2,
+      "x": {
+        "L": {
+          "F": 5,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            2,
+            5
+          ],
+          "safe": 4
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    },
+    {
+      "D": 0,
+      "common": [
+        "L"
+      ],
+      "common_only": true,
+      "deferred": [],
+      "faulty": false,
+      "h21": false,
+      "policies": 4,
+      "preserving": [],
+      "signal": true,
+      "universal": false,
+      "width": 3,
+      "x": {
+        "L": {
+          "F": 9,
+          "personal": {
+            "a": 3,
+            "b": 3,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            1,
+            9
+          ],
+          "safe": 9
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    },
+    {
+      "D": 0,
+      "common": [],
+      "common_only": false,
+      "deferred": [],
+      "faulty": true,
+      "h21": false,
+      "policies": 4,
+      "preserving": [],
+      "signal": true,
+      "universal": false,
+      "width": 3,
+      "x": {
+        "L": {
+          "F": 10,
+          "personal": {
+            "a": 3,
+            "b": 3,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 9
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    },
+    {
+      "D": 0,
+      "common": [
+        "L"
+      ],
+      "common_only": true,
+      "deferred": [],
+      "faulty": false,
+      "h21": true,
+      "policies": 4,
+      "preserving": [],
+      "signal": true,
+      "universal": false,
+      "width": 4,
+      "x": {
+        "L": {
+          "F": 16,
+          "personal": {
+            "a": 4,
+            "b": 4,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            1,
+            16
+          ],
+          "safe": 16
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    },
+    {
+      "D": 0,
+      "common": [],
+      "common_only": false,
+      "deferred": [],
+      "faulty": true,
+      "h21": false,
+      "policies": 4,
+      "preserving": [],
+      "signal": true,
+      "universal": false,
+      "width": 4,
+      "x": {
+        "L": {
+          "F": 17,
+          "personal": {
+            "a": 4,
+            "b": 4,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            2,
+            17
+          ],
+          "safe": 16
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    },
+    {
+      "D": 1,
+      "common": [
+        "L",
+        "wait:L"
+      ],
+      "common_only": true,
+      "deferred": [
+        "wait:L"
+      ],
+      "faulty": false,
+      "h21": false,
+      "policies": 8,
+      "preserving": [],
+      "signal": false,
+      "universal": false,
+      "width": 2,
+      "x": {
+        "L": {
+          "F": 4,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            1,
+            1,
+            4
+          ],
+          "safe": 4
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    },
+    {
+      "D": 1,
+      "common": [],
+      "common_only": false,
+      "deferred": [],
+      "faulty": true,
+      "h21": false,
+      "policies": 8,
+      "preserving": [],
+      "signal": false,
+      "universal": false,
+      "width": 2,
+      "x": {
+        "L": {
+          "F": 5,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            5
+          ],
+          "safe": 4
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    },
+    {
+      "D": 1,
+      "common": [
+        "L",
+        "wait:L"
+      ],
+      "common_only": true,
+      "deferred": [
+        "wait:L"
+      ],
+      "faulty": false,
+      "h21": false,
+      "policies": 8,
+      "preserving": [],
+      "signal": false,
+      "universal": false,
+      "width": 3,
+      "x": {
+        "L": {
+          "F": 9,
+          "personal": {
+            "a": 3,
+            "b": 3,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            1,
+            1,
+            9
+          ],
+          "safe": 9
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    },
+    {
+      "D": 1,
+      "common": [],
+      "common_only": false,
+      "deferred": [],
+      "faulty": true,
+      "h21": false,
+      "policies": 8,
+      "preserving": [],
+      "signal": false,
+      "universal": false,
+      "width": 3,
+      "x": {
+        "L": {
+          "F": 10,
+          "personal": {
+            "a": 3,
+            "b": 3,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 9
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    },
+    {
+      "D": 1,
+      "common": [
+        "L",
+        "wait:L"
+      ],
+      "common_only": true,
+      "deferred": [
+        "wait:L"
+      ],
+      "faulty": false,
+      "h21": true,
+      "policies": 8,
+      "preserving": [],
+      "signal": false,
+      "universal": false,
+      "width": 4,
+      "x": {
+        "L": {
+          "F": 16,
+          "personal": {
+            "a": 4,
+            "b": 4,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            1,
+            1,
+            16
+          ],
+          "safe": 16
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    },
+    {
+      "D": 1,
+      "common": [],
+      "common_only": false,
+      "deferred": [],
+      "faulty": true,
+      "h21": false,
+      "policies": 8,
+      "preserving": [],
+      "signal": false,
+      "universal": false,
+      "width": 4,
+      "x": {
+        "L": {
+          "F": 17,
+          "personal": {
+            "a": 4,
+            "b": 4,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            17
+          ],
+          "safe": 16
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    },
+    {
+      "D": 1,
+      "common": [
+        "L",
+        "wait:L,L",
+        "wait:L,y",
+        "wait:x,L",
+        "wait:x,y"
+      ],
+      "common_only": false,
+      "deferred": [
+        "wait:L,L",
+        "wait:L,y",
+        "wait:x,L",
+        "wait:x,y"
+      ],
+      "faulty": false,
+      "h21": false,
+      "policies": 20,
+      "preserving": [
+        "wait:x,y"
+      ],
+      "signal": true,
+      "universal": false,
+      "width": 2,
+      "x": {
+        "L": {
+          "F": 4,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            1,
+            1,
+            4
+          ],
+          "safe": 4
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    },
+    {
+      "D": 1,
+      "common": [
+        "wait:x,y"
+      ],
+      "common_only": false,
+      "deferred": [
+        "wait:x,y"
+      ],
+      "faulty": true,
+      "h21": false,
+      "policies": 20,
+      "preserving": [
+        "wait:x,y"
+      ],
+      "signal": true,
+      "universal": false,
+      "width": 2,
+      "x": {
+        "L": {
+          "F": 5,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            5
+          ],
+          "safe": 4
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    },
+    {
+      "D": 1,
+      "common": [
+        "L",
+        "wait:L,L",
+        "wait:L,y",
+        "wait:x,L",
+        "wait:x,y"
+      ],
+      "common_only": false,
+      "deferred": [
+        "wait:L,L",
+        "wait:L,y",
+        "wait:x,L",
+        "wait:x,y"
+      ],
+      "faulty": false,
+      "h21": false,
+      "policies": 20,
+      "preserving": [
+        "wait:x,y"
+      ],
+      "signal": true,
+      "universal": false,
+      "width": 3,
+      "x": {
+        "L": {
+          "F": 9,
+          "personal": {
+            "a": 3,
+            "b": 3,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            1,
+            1,
+            9
+          ],
+          "safe": 9
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    },
+    {
+      "D": 1,
+      "common": [
+        "wait:x,y"
+      ],
+      "common_only": false,
+      "deferred": [
+        "wait:x,y"
+      ],
+      "faulty": true,
+      "h21": false,
+      "policies": 20,
+      "preserving": [
+        "wait:x,y"
+      ],
+      "signal": true,
+      "universal": false,
+      "width": 3,
+      "x": {
+        "L": {
+          "F": 10,
+          "personal": {
+            "a": 3,
+            "b": 3,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 9
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    },
+    {
+      "D": 1,
+      "common": [
+        "L",
+        "wait:L,L",
+        "wait:L,y",
+        "wait:x,L",
+        "wait:x,y"
+      ],
+      "common_only": true,
+      "deferred": [
+        "wait:L,L",
+        "wait:L,y",
+        "wait:x,L",
+        "wait:x,y"
+      ],
+      "faulty": false,
+      "h21": true,
+      "policies": 20,
+      "preserving": [
+        "wait:x,y"
+      ],
+      "signal": true,
+      "universal": false,
+      "width": 4,
+      "x": {
+        "L": {
+          "F": 16,
+          "personal": {
+            "a": 4,
+            "b": 4,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            1,
+            1,
+            16
+          ],
+          "safe": 16
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    },
+    {
+      "D": 1,
+      "common": [
+        "wait:x,y"
+      ],
+      "common_only": false,
+      "deferred": [
+        "wait:x,y"
+      ],
+      "faulty": true,
+      "h21": false,
+      "policies": 20,
+      "preserving": [
+        "wait:x,y"
+      ],
+      "signal": true,
+      "universal": false,
+      "width": 4,
+      "x": {
+        "L": {
+          "F": 17,
+          "personal": {
+            "a": 4,
+            "b": 4,
+            "f": 1,
+            "k": 0,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            17
+          ],
+          "safe": 16
+        },
+        "idle": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        },
+        "x": {
+          "F": 16,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 4,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            16
+          ],
+          "safe": 16
+        },
+        "y": {
+          "F": 10,
+          "personal": {
+            "a": 2,
+            "b": 2,
+            "f": 1,
+            "k": 2,
+            "u": 1
+          },
+          "profile": [
+            1,
+            2,
+            10
+          ],
+          "safe": 8
+        }
+      }
+    }
+  ],
+  "omitted": {
+    "D": 0,
+    "common": [
+      "L",
+      "both"
+    ],
+    "common_only": true,
+    "deferred": [],
+    "faulty": false,
+    "h21": true,
+    "policies": 5,
+    "preserving": [
+      "both"
+    ],
+    "signal": false,
+    "universal": true,
+    "width": 4,
+    "x": {
+      "L": {
+        "F": 16,
+        "personal": {
+          "a": 4,
+          "b": 4,
+          "f": 1,
+          "k": 0,
+          "u": 1
+        },
+        "profile": [
+          1,
+          16
+        ],
+        "safe": 16
+      },
+      "idle": {
+        "F": 10,
+        "personal": {
+          "a": 2,
+          "b": 2,
+          "f": 1,
+          "k": 2,
+          "u": 1
+        },
+        "profile": [
+          2,
+          10
+        ],
+        "safe": 8
+      },
+      "x": {
+        "F": 16,
+        "personal": {
+          "a": 2,
+          "b": 2,
+          "f": 1,
+          "k": 4,
+          "u": 1
+        },
+        "profile": [
+          2,
+          16
+        ],
+        "safe": 16
+      },
+      "y": {
+        "F": 10,
+        "personal": {
+          "a": 2,
+          "b": 2,
+          "f": 1,
+          "k": 2,
+          "u": 1
+        },
+        "profile": [
+          2,
+          10
+        ],
+        "safe": 8
+      }
+    }
+  },
+  "totals": {
+    "policy_rows": 216,
+    "structures": 24,
+    "tests": 1800
+  },
+  "unknown": "unknown"
+}
