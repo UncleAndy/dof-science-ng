@@ -1,0 +1,35 @@
+{
+  "grids": {
+    "1": {
+      "avoid": 15,
+      "hit": 5,
+      "skid": 11
+    },
+    "1/10": {
+      "avoid": 150,
+      "hit": 50,
+      "skid": 101
+    },
+    "1/100": {
+      "avoid": 1500,
+      "hit": 500,
+      "skid": 1001
+    },
+    "15": {
+      "avoid": 1,
+      "hit": 1,
+      "skid": 1
+    }
+  },
+  "set_witness": [
+    "00",
+    "01",
+    "10"
+  ],
+  "summary": {
+    "copies": 3645,
+    "raw_increases": 3348,
+    "set_merges": 144,
+    "tables": 729
+  }
+}

@@ -13,6 +13,7 @@
 - [H22. Кластерный расчёт](H22-cluster-refinement/research.ru.md) и [H23. Несовместимые сочетания](H23-incompatibility-sources/research.ru.md).
 - [H24. Наследие выбора](H24-post-collapse-legacy/research.ru.md) и [H25. Порождение и передача возможностей](H25-generation-and-inheritance/research.ru.md).
 - [H26. Оракул](H26-oracle/research.ru.md), [H27. Время на прогноз](H27-time-cost/research.ru.md) и [H28. Практический предел допустимости коллапса](H28-collapse-under-uncertainty/research.ru.md).
+- [H29. Способы реализации](H29-variants-and-realizations/research.ru.md), [H30. Горизонт различимости](H30-horizon-refinement/research.ru.md), [H31. Разрешение прогноза](H31-oracle-resolution/research.ru.md) и [H32. Инвариантность представления](H32-representation-invariance/research.ru.md).
 
 ## Воспроизведение
 
@@ -34,4 +35,10 @@ python3 -B H25-generation-and-inheritance/verify.py
 
 ```sh
 python3 -B verify_h26_h28.py
+```
+
+[Сквозная проверка H29–H32](verify_h29_h32.py) использует Python 3.10+ и Lean 4.29.1 (Std). Она сверяет связи плана, контрольные примеры и независимые счётчики, повторяет четыре расчёта и проверяет зависимости 13 утверждений Lean. Соседний репозиторий не нужен.
+
+```sh
+python3 -B verify_h29_h32.py
 ```
