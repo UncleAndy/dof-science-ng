@@ -38,6 +38,10 @@
 | H26 | [Оракул и полнота прогноза дерева возможностей](H26-oracle/README.ru.md) · [Результат](H26-oracle/research.ru.md) | H1, H20, H23, H25 |
 | H27 | [Временная стоимость прогнозирования](H27-time-cost/README.ru.md) · [Результат](H27-time-cost/research.ru.md) | H19, H20, H26 |
 | H28 | [Практический предел допустимости коллапса](H28-collapse-under-uncertainty/README.ru.md) · [Результат](H28-collapse-under-uncertainty/research.ru.md) | H17, H19, H20, H21, H26, H27 |
+| H29 | [Вариант и способы его реализации: протокол](H29-variants-and-realizations/protocol.ru.md) | H1, H23, H26 |
+| H30 | [Когда проявляется различие текущих способов: протокол](H30-horizon-refinement/protocol.ru.md) | H25, H29 |
+| H31 | [Что Оракул может установить о составе вариантов: протокол](H31-oracle-resolution/protocol.ru.md) | H26, H27, H29, H30 |
+| H32 | [Инвариантность представления дерева возможностей: протокол](H32-representation-invariance/protocol.ru.md) | H1, H22, H29, H30 |
 
 ### Проверка H16–H24
 
