@@ -42,6 +42,10 @@
 | H30 | [Когда проявляется различие текущих способов](H30-horizon-refinement/README.ru.md) · [Результат](H30-horizon-refinement/research.ru.md) | H25, H29 |
 | H31 | [Что Оракул может установить о составе вариантов](H31-oracle-resolution/README.ru.md) · [Результат](H31-oracle-resolution/research.ru.md) | H26, H27, H29, H30 |
 | H32 | [Инвариантность представления дерева возможностей](H32-representation-invariance/README.ru.md) · [Результат](H32-representation-invariance/research.ru.md) | H1, H22, H29, H30 |
+| H33 | [Угасание последствий выбора: протокол](H33-fading-effects/protocol.ru.md) | H25, H29, H30 |
+| H34 | [Временное совпадение и окончательное слияние продолжений: протокол](H34-continuation-equivalence/protocol.ru.md) | H20, H32, H33 |
+| H35 | [Разные пути к одной цели: число историй и надёжность: протокол](H35-routes-and-reliability/protocol.ru.md) | H20, H26, H32, H33, H34 |
+| H36 | [Изменение во времени и преимущество на общей дате: протокол](H36-matched-comparisons/protocol.ru.md) | H1, H17, H25, H35 |
 
 ### Проверка H16–H24
 
