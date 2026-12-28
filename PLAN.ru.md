@@ -46,6 +46,7 @@
 | H34 | [Временное совпадение и окончательное слияние продолжений](H34-continuation-equivalence/README.ru.md) · [Результат](H34-continuation-equivalence/research.ru.md) | H20, H32, H33 |
 | H35 | [Разные пути к одной цели: число историй и надёжность](H35-routes-and-reliability/README.ru.md) · [Результат](H35-routes-and-reliability/research.ru.md) | H20, H26, H32, H33, H34 |
 | H36 | [Изменение во времени и преимущество на общей дате](H36-matched-comparisons/README.ru.md) · [Результат](H36-matched-comparisons/research.ru.md) | H1, H17, H25, H35 |
+| H37 | [Профили отказов](H37-failure-profiles/protocol.ru.md) | H23, H26, H35, H36 |
 
 ### Проверка H16–H24
 
