@@ -1,0 +1,202 @@
+{
+  "examples": {
+    "backup": {
+      "paths": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "scores": {
+        "blind": "1/2",
+        "early_bit": "1",
+        "full": "1",
+        "late": "1/2",
+        "retry": "1"
+      }
+    },
+    "blocked": {
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "scores": {
+        "blind": "0",
+        "early_bit": "0",
+        "full": "0",
+        "late": "0",
+        "retry": "0"
+      }
+    },
+    "clear": {
+      "paths": [
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "scores": {
+        "blind": "1",
+        "early_bit": "1",
+        "full": "1",
+        "late": "1",
+        "retry": "1"
+      }
+    },
+    "independent": {
+      "paths": [
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "scores": {
+        "blind": "1/2",
+        "early_bit": "3/4",
+        "full": "3/4",
+        "late": "1/2",
+        "retry": "3/4"
+      }
+    },
+    "one": {
+      "paths": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "scores": {
+        "blind": "1/2",
+        "early_bit": "1/2",
+        "full": "1/2",
+        "late": "1/2",
+        "retry": "1/2"
+      }
+    },
+    "shared": {
+      "paths": [
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "scores": {
+        "blind": "1/2",
+        "early_bit": "1/2",
+        "full": "1/2",
+        "late": "1/2",
+        "retry": "1/2"
+      }
+    }
+  },
+  "independent": {
+    "0:1": "1",
+    "0:2": "1",
+    "0:3": "1",
+    "1/2:1": "1/2",
+    "1/2:2": "3/4",
+    "1/2:3": "7/8",
+    "1:1": "0",
+    "1:2": "0",
+    "1:3": "0"
+  },
+  "signs": {
+    "equal": 886,
+    "less": 525,
+    "more": 2685
+  },
+  "stats": {
+    "blind": {
+      "guarantees": 2977,
+      "open_not_guaranteed": 4080,
+      "strict": 23037,
+      "tie": 26115
+    },
+    "early_bit": {
+      "guarantees": 4489,
+      "open_not_guaranteed": 2568,
+      "strict": 28341,
+      "tie": 20811
+    },
+    "full": {
+      "guarantees": 7057,
+      "open_not_guaranteed": 0,
+      "strict": 33405,
+      "tie": 15747
+    }
+  }
+}
