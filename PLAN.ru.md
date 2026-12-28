@@ -47,6 +47,7 @@
 | H35 | [Разные пути к одной цели: число историй и надёжность](H35-routes-and-reliability/README.ru.md) · [Результат](H35-routes-and-reliability/research.ru.md) | H20, H26, H32, H33, H34 |
 | H36 | [Изменение во времени и преимущество на общей дате](H36-matched-comparisons/README.ru.md) · [Результат](H36-matched-comparisons/research.ru.md) | H1, H17, H25, H35 |
 | H37 | [Профили отказов](H37-failure-profiles/README.ru.md) · [Результат](H37-failure-profiles/research.ru.md) | H23, H26, H35, H36 |
+| H38 | [Любая выделяемая подсистема: изменение целевого принципа](H38-any-subsystem/protocol.ru.md) | H1, H5, H8, H13, H19, H23–H28, H32–H37 |
 
 ### Проверка H16–H24
 
