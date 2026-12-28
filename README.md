@@ -15,6 +15,7 @@
 - [H26. Оракул](H26-oracle/research.ru.md), [H27. Время на прогноз](H27-time-cost/research.ru.md) и [H28. Практический предел допустимости коллапса](H28-collapse-under-uncertainty/research.ru.md).
 - [H29. Способы реализации](H29-variants-and-realizations/research.ru.md), [H30. Горизонт различимости](H30-horizon-refinement/research.ru.md), [H31. Разрешение прогноза](H31-oracle-resolution/research.ru.md) и [H32. Инвариантность представления](H32-representation-invariance/research.ru.md).
 - [H33. Угасание последствий](H33-fading-effects/research.ru.md), [H34. Слияние продолжений](H34-continuation-equivalence/research.ru.md), [H35. Пути и надёжность](H35-routes-and-reliability/research.ru.md) и [H36. Сравнение ветвей](H36-matched-comparisons/research.ru.md).
+- [H37. Профили отказов и гарантия до получения сведений](H37-failure-profiles/research.ru.md). Проверка: `python3 -B H37-failure-profiles/verify.py`.
 
 ## Воспроизведение
 
